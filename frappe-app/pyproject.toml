@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "taoshe_sop"
+version = "0.2.1"
+description = "Taoshe hotel SOP and inspection workspace"
+requires-python = ">=3.10"
+dependencies = ["pypinyin==0.55.0"]
+
+[tool.setuptools.package-data]
+taoshe_sop = ["modules.txt", "patches.txt", "catalog.v1.json", "photo_site.json", "daily_inspections.v1.json", "www/*.html", "www/*.py", "public/portal/*"]

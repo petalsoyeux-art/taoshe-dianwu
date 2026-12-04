@@ -1,0 +1,2675 @@
+{
+  "schema_version": 1,
+  "title": "陶舍酒店岗位SOP及拍照清单",
+  "sources": {
+    "F": "前厅部质检表（更新版）.docx",
+    "H": "客房部质检表（统一计分版）.docx",
+    "D": "餐饮部质检表（修订版）.docx",
+    "KM": "客房经理绩效考核确认书（携程差评扣分修订）.pdf",
+    "KS": "客房主管绩效考核确认书版（携程差评扣分修订）.pdf",
+    "CH": "陶舍酒店厨师长绩效考核确认书.docx",
+    "M": "陶舍酒店月度绩效考核打分表（五栏版）.xlsx"
+  },
+  "guidance": [
+    [
+      "计分与调度",
+      "本清单转化原制度为岗位执行任务。照片数量及构图为执行设计；标注原件水印的项目保留原留痕要求。有效样本、原分值、专项归因和薪酬由原表和授权复核核定。"
+    ],
+    [
+      "统一例检",
+      "前厅、客房和餐饮每月25日例检，月末补核全月资料与整改后签认。前厅不少于3笔适用订单和2个不同班次；客房不少于3间已清洁客房、另看大清及公区；餐饮至少看一次早餐营业。"
+    ],
+    [
+      "前厅版本",
+      "采用《前厅部质检表（更新版）》D-01措辞，以五栏版作为绩效取证主表，与普通版交叉核对。前厅履责、差评及提成保留原岗位口径。"
+    ],
+    [
+      "客房版本",
+      "采用《客房部质检表（统一计分版）》编制检查SOP。较早修订版的主管质检只含A+B，统一计分版改为经理与主管共用A+B+C。客房主管确认书仍有客房质检50分字样，正式发分前由酒店核定确认书和打分表最终取数范围。"
+    ],
+    [
+      "时点确认",
+      "门店班次的起止、实际早餐开档和收档时间按本店排班。原件明确的每月25日、周频、月频、9:30前、5分钟及3分钟照录。前厅企微预抵提前添加时，关怀起算口径需门店确认。"
+    ],
+    [
+      "岗位名称",
+      "前厅接待对应原表前台员工，PA保洁对应原表PA。工程归属客房部。明档、勤杂按副厨确认的当班分工落实餐饮对客服务。综合部相关岗位来自附件中的复核职责。"
+    ],
+    [
+      "现场照片通用",
+      "拍摄实际任务点位，画面清晰可判断。整改前后宜同角度对比。客房管理岗要求水印的项目按对应原件留存水印照；允许水印视频的按原流程。当前App相机照片尚无原件所需水印能力。"
+    ],
+    [
+      "照片隐私",
+      "客房只在许可且无客时拍，公厕须在空场确认后拍。凭据用脱敏编号；避免拍住客和可识别个人信息，证件、房卡号、账单流水、聊天明细留原授权系统。异常先报告、隔离或处置，再安全取证。"
+    ],
+    [
+      "抽样与复查",
+      "记录任务编号、检查日期、房间或区域、有效样本、结果和证据编号。问题写明事实、责任人、期限，复查填时间、结果、关闭人。疑似红线登记专项，认定后按原文件剔除或计分。"
+    ],
+    [
+      "App范围",
+      "仅固定班次、建议拍照且支持1–3张的模板可导入为停用草稿。按房间事件、周/月任务、后台截图、零照片及水印保留在SOP清单，此版尚需相应功能配置；导入前填门店实际班次与时间窗。"
+    ],
+    [
+      "绩效周期",
+      "部分岗位确认书及打分表适用期至2026年12月31日。跨考核周期启用绩效口径应复核新文件；日常现场SOP和原料照片清单可单独审核。"
+    ],
+    [
+      "源文件重复",
+      "子压缩包中的两份客房确认书和五栏版打分表与外层同名文件逐字节一致，使用一份。"
+    ]
+  ],
+  "templates": [
+    {
+      "code": "F01",
+      "department": "前厅部",
+      "position": "前厅接待",
+      "title": "仪容与岗前准备",
+      "schedule": "shift",
+      "timing": "每班接岗前；时刻按排班确认",
+      "assignment": "person",
+      "steps": "逐项检查工装、鞋袜、工牌、发型、指甲和饰物；熟悉本班客房、早餐、陶瓷手绘信息及西站和机场指引。",
+      "photo_count": 0,
+      "shots": "",
+      "other_evidence": "主管现场抽查；产品问答与岗前检查记录。",
+      "reviewer": "前厅主管",
+      "source": [
+        "F:A-01,A-03"
+      ],
+      "photo_policy": "none",
+      "app_ready_after_shift_confirmation": false,
+      "app_note": "凭记录或观察验收，现版 App 需要支持零照片和凭据编号。"
+    },
+    {
+      "code": "F02",
+      "department": "前厅部",
+      "position": "前厅接待",
+      "title": "接待台与水吧交班",
+      "schedule": "shift",
+      "timing": "每班交接后；时刻按排班确认",
+      "assignment": "lead",
+      "steps": "整理台面、水吧、抽屉和值班区；抽屉分类，交班后收妥私物，确认台面无遗留资料。",
+      "photo_count": 2,
+      "shots": "接待台与值班区全景；水吧台面全景。抽屉仅在抽查且无敏感内容时补拍。",
+      "other_evidence": "当班交接记录；异常记录。",
+      "reviewer": "前厅主管",
+      "source": [
+        "F:D-01"
+      ],
+      "photo_policy": "suggested",
+      "app_ready_after_shift_confirmation": true,
+      "app_note": "可导入待启用，先填门店实际班次和任务时间窗。"
+    },
+    {
+      "code": "F03",
+      "department": "前厅部",
+      "position": "前厅接待",
+      "title": "大堂巡看与运行设置",
+      "schedule": "shift",
+      "timing": "每班巡看；时刻按排班确认",
+      "assignment": "lead",
+      "steps": "巡看大堂与休息区，发现卫生问题通知PA并复核；查设备线材、照明、空调、香氛和背景音乐。设备异常按报修、隔离或替代流程处理。",
+      "photo_count": 1,
+      "shots": "无客人大堂或休息区全景；发现异常时按点位另留近照。",
+      "other_evidence": "大堂运行检查、PA通知与复查、报修单。声音、气味、温度按实测确认。",
+      "reviewer": "前厅主管",
+      "source": [
+        "F:D-02,D-03,D-04"
+      ],
+      "photo_policy": "suggested",
+      "app_ready_after_shift_confirmation": true,
+      "app_note": "可导入待启用，先填门店实际班次和任务时间窗。"
+    },
+    {
+      "code": "F04",
+      "department": "前厅部",
+      "position": "前厅接待",
+      "title": "迎宾 电话预订与到店接待",
+      "schedule": "event",
+      "timing": "每次服务发生时",
+      "assignment": "person",
+      "steps": "主动问候；听到呼唤5秒内回应；电话3声内接听，核对日期、房型、间晚与特殊需求。到店说明房型、费用和押金，按流程收款、制卡及指引。",
+      "photo_count": 0,
+      "shots": "",
+      "other_evidence": "抽查脱敏订单号、当班记录或现场观察。",
+      "reviewer": "前厅主管",
+      "source": [
+        "F:A-02,A-04,B-02"
+      ],
+      "photo_policy": "none",
+      "app_ready_after_shift_confirmation": false,
+      "app_note": "保留原触发规则，现版 App 尚未支持此类自动派发。"
+    },
+    {
+      "code": "F05",
+      "department": "前厅部",
+      "position": "前厅接待",
+      "title": "预抵联系及企微添加",
+      "schedule": "event",
+      "timing": "按当日预抵名单；到店前",
+      "assignment": "person",
+      "steps": "联系核实预计到店时间、人数与特殊需求，按本店流程使用前台客服企微添加客人，记录成功或未联系成功的原因。",
+      "photo_count": 0,
+      "shots": "",
+      "other_evidence": "《预抵联系表》及脱敏订单号。",
+      "reviewer": "前厅主管",
+      "source": [
+        "F:B-01"
+      ],
+      "photo_policy": "none",
+      "app_ready_after_shift_confirmation": false,
+      "app_note": "保留原触发规则，现版 App 尚未支持此类自动派发。"
+    },
+    {
+      "code": "F06",
+      "department": "前厅部",
+      "position": "前厅接待",
+      "title": "入住15分钟关怀",
+      "schedule": "event",
+      "timing": "原表为客服企微添加后15分钟内",
+      "assignment": "person",
+      "steps": "询问入住体验，登记添加时刻、关怀时刻、反馈、处理及未完交接。预抵已添加但客人尚未入住时，起算口径由门店确认后再配置提醒。",
+      "photo_count": 0,
+      "shots": "",
+      "other_evidence": "《入住15分钟关怀表》及脱敏凭据号，保留实际时间。",
+      "reviewer": "前厅主管",
+      "source": [
+        "F:B-03,B-06"
+      ],
+      "photo_policy": "none",
+      "app_ready_after_shift_confirmation": false,
+      "app_note": "保留原触发规则，现版 App 尚未支持此类自动派发。"
+    },
+    {
+      "code": "F07",
+      "department": "前厅部",
+      "position": "前厅接待",
+      "title": "离店回访与未完交接",
+      "schedule": "event",
+      "timing": "离店后；未完成事项交下一班",
+      "assignment": "person",
+      "steps": "电话回访并登记时间、体验、问题及跟进；未联系到保留尝试记录；特殊需求、回访、关怀或投诉未完时写明进展、接手人和下一步。",
+      "photo_count": 0,
+      "shots": "",
+      "other_evidence": "回访台账、交接记录、后续完成编号。",
+      "reviewer": "前厅主管",
+      "source": [
+        "F:B-04,B-06"
+      ],
+      "photo_policy": "none",
+      "app_ready_after_shift_confirmation": false,
+      "app_note": "保留原触发规则，现版 App 尚未支持此类自动派发。"
+    },
+    {
+      "code": "F08",
+      "department": "前厅部",
+      "position": "前厅接待",
+      "title": "实名 未成年人及访客核验",
+      "schedule": "event",
+      "timing": "办理入住、访客登记或补卡时",
+      "assignment": "person",
+      "steps": "按本店核定流程完成证件核验、一人一证、信息录入与上传；未成年人、访客和补卡按对应流程询问、确认、授权并记录异常。重大异常立即上报。",
+      "photo_count": 0,
+      "shots": "",
+      "other_evidence": "仅在SOP写脱敏订单或业务流水编号；原始登记在授权系统查阅。",
+      "reviewer": "前厅主管→前厅经理",
+      "source": [
+        "F:C-01,C-02,C-03,C-04,R-01"
+      ],
+      "photo_policy": "none",
+      "app_ready_after_shift_confirmation": false,
+      "app_note": "保留原触发规则，现版 App 尚未支持此类自动派发。"
+    },
+    {
+      "code": "F09",
+      "department": "前厅部",
+      "position": "前厅接待",
+      "title": "班前班后对账与异常交接",
+      "schedule": "shift",
+      "timing": "每班班前、班后；按排班确认",
+      "assignment": "person",
+      "steps": "核对PMS/POS、支付流水和交班记录；核对收款渠道、押金、退款、冲销、发票、团队账和挂账；异常入交接并报财务。S账超过原定48小时核查原因及处理。",
+      "photo_count": 0,
+      "shots": "",
+      "other_evidence": "账务及审批原号、交接单、财务复核；SOP仅引用脱敏编号。",
+      "reviewer": "前厅主管／财务",
+      "source": [
+        "F:E-01,E-02,E-03,E-04,R-02"
+      ],
+      "photo_policy": "none",
+      "app_ready_after_shift_confirmation": false,
+      "app_note": "凭记录或观察验收，现版 App 需要支持零照片和凭据编号。"
+    },
+    {
+      "code": "F10",
+      "department": "前厅部",
+      "position": "前厅接待",
+      "title": "好评归属及销售凭证",
+      "schedule": "event",
+      "timing": "评价或销售发生后登记；月末核算",
+      "assignment": "person",
+      "steps": "按订单核实实际取得人和提成档位，同一评价计一次；携程优质档文字不少于15字且配图不少于4张；销售项目核对订单及归属。",
+      "photo_count": 0,
+      "shots": "",
+      "other_evidence": "平台原评价与交易凭据编号，携程评价配图是客人原评价内容。",
+      "reviewer": "前厅主管→前厅经理",
+      "source": [
+        "F:B-07,E-05"
+      ],
+      "photo_policy": "none",
+      "app_ready_after_shift_confirmation": false,
+      "app_note": "保留原触发规则，现版 App 尚未支持此类自动派发。"
+    },
+    {
+      "code": "F11",
+      "department": "前厅部",
+      "position": "前厅主管",
+      "title": "当班抽查与安保交接",
+      "schedule": "shift",
+      "timing": "每个负责班次；按排班确认",
+      "assignment": "lead",
+      "steps": "核对预抵、关怀、回访、投诉、账务及交接；检查安保巡查重点点位和异常是否处置并交接，联系责任人补核。",
+      "photo_count": 0,
+      "shots": "",
+      "other_evidence": "班次抽查、安保巡查、财务确认和整改编号。",
+      "reviewer": "前厅经理",
+      "source": [
+        "F:B-01,B-03,B-04,B-06,D-05,E-01"
+      ],
+      "photo_policy": "none",
+      "app_ready_after_shift_confirmation": false,
+      "app_note": "凭记录或观察验收，现版 App 需要支持零照片和凭据编号。"
+    },
+    {
+      "code": "F12",
+      "department": "前厅部",
+      "position": "前厅主管",
+      "title": "前厅月度质检抽样",
+      "schedule": "day25",
+      "timing": "每月25日；月末补核",
+      "assignment": "lead",
+      "steps": "按A至E逐项组织；当月不少于3笔适用订单、2个不同班次，覆盖预抵、在住、离店和交接；实际客诉和高风险逐件核查。",
+      "photo_count": 1,
+      "shots": "抽查接待台、水吧或大堂现场代表点；异常项按点位留照，后台按凭据。",
+      "other_evidence": "原质检表、抽样清单、合格数/有效数、不适用原因和问题编号。",
+      "reviewer": "前厅经理确认→店长",
+      "source": [
+        "F:说明,A-E"
+      ],
+      "photo_policy": "suggested",
+      "app_ready_after_shift_confirmation": false,
+      "app_note": "保留原触发规则，现版 App 尚未支持此类自动派发。"
+    },
+    {
+      "code": "F13",
+      "department": "前厅部",
+      "position": "前厅主管",
+      "title": "错账及高风险初核",
+      "schedule": "event",
+      "timing": "发现时上报；按班次归因，月末汇总",
+      "assignment": "lead",
+      "steps": "先处置、保留原始凭据并上报；核对发生时间、班次和复核结果；财务确认已按岗位扣分的同一事实不重复计入普通质检。",
+      "photo_count": 0,
+      "shots": "",
+      "other_evidence": "财务复核、专项编号、授权系统中的原凭据。",
+      "reviewer": "前厅经理／财务→店长",
+      "source": [
+        "F:R-01,R-02,R-03,R-04,R-05",
+        "M:前厅主管"
+      ],
+      "photo_policy": "none",
+      "app_ready_after_shift_confirmation": false,
+      "app_note": "保留原触发规则，现版 App 尚未支持此类自动派发。"
+    },
+    {
+      "code": "F14",
+      "department": "前厅部",
+      "position": "前厅经理",
+      "title": "前厅培训与带教",
+      "schedule": "monthly",
+      "timing": "每月2次；具体日期按店长确认",
+      "assignment": "lead",
+      "steps": "先制定培训主题和计划；组织培训、带教或抽查；登记签到、当场检查及后续整改。",
+      "photo_count": 1,
+      "shots": "培训现场全景或演示点位，避开可识别的客人与敏感画面；照片用于建议留痕。",
+      "other_evidence": "培训计划、签到、记录和抽查/整改资料。",
+      "reviewer": "店长",
+      "source": [
+        "M:前厅经理第6行"
+      ],
+      "photo_policy": "suggested",
+      "app_ready_after_shift_confirmation": false,
+      "app_note": "保留原触发规则，现版 App 尚未支持此类自动派发。"
+    },
+    {
+      "code": "F15",
+      "department": "前厅部",
+      "position": "前厅经理",
+      "title": "关键班次与店长任务跟进",
+      "schedule": "shift",
+      "timing": "每日核排班；任务按交办期限",
+      "assignment": "lead",
+      "steps": "核对关键班次、中班管理岗和晚班人员配置；缺位立即补位；逐项登记店长交办事项、期限、结果和异常。",
+      "photo_count": 0,
+      "shots": "",
+      "other_evidence": "排班、出勤、补位与已确认的交办记录。",
+      "reviewer": "店长",
+      "source": [
+        "M:前厅经理第10–11行"
+      ],
+      "photo_policy": "none",
+      "app_ready_after_shift_confirmation": false,
+      "app_note": "凭记录或观察验收，现版 App 需要支持零照片和凭据编号。"
+    },
+    {
+      "code": "F16",
+      "department": "前厅部",
+      "position": "前厅经理",
+      "title": "月末OTA取数和部门复盘",
+      "schedule": "monthend",
+      "timing": "最后一个自然日取评分；月末补核",
+      "assignment": "lead",
+      "steps": "按携程、抖音、飞猪、美团、去哪儿、同程/艺龙留后台月末评分截图；记录确认缺项或待核、有效差评及违规条数，形成复盘和责任整改。",
+      "photo_count": 0,
+      "shots": "",
+      "other_evidence": "后台原截图（保留门店、平台、日期和评分，遮蔽无关身份信息）、取数台账、会议或整改记录。",
+      "reviewer": "经营管理部／店长",
+      "source": [
+        "F:B-08",
+        "M:前厅OTA取数及前厅经理第9行"
+      ],
+      "photo_policy": "none",
+      "app_ready_after_shift_confirmation": false,
+      "app_note": "保留原触发规则，现版 App 尚未支持此类自动派发。"
+    },
+    {
+      "code": "F17",
+      "department": "前厅部",
+      "position": "前厅经理",
+      "title": "月末质检和前台履职核定",
+      "schedule": "monthend",
+      "timing": "月末补核并签认",
+      "assignment": "lead",
+      "steps": "核对例检、全月记录和整改；核对履责评分、提成归属、明确的数据缺口与专项；完成部门签认后报店长。",
+      "photo_count": 0,
+      "shots": "",
+      "other_evidence": "部门质检表、培训证据、财务核定错账、履职及提成凭据。",
+      "reviewer": "店长／财务",
+      "source": [
+        "F:说明,R-02,R-04",
+        "M:月度汇总及前厅经理"
+      ],
+      "photo_policy": "none",
+      "app_ready_after_shift_confirmation": false,
+      "app_note": "保留原触发规则，现版 App 尚未支持此类自动派发。"
+    },
+    {
+      "code": "F18",
+      "department": "前厅部",
+      "position": "安保",
+      "title": "当班安全巡查与交接",
+      "schedule": "shift",
+      "timing": "按门店巡查表和当班点位",
+      "assignment": "location",
+      "steps": "按范围查重点区及疏散通道，异常先报处再复查；交班写清点位、时间、异常及处置。",
+      "photo_count": 1,
+      "shots": "指定通道或点位全景，能看清是否畅通；异常可补一张近景。",
+      "other_evidence": "安保巡查、异常上报、交班记录。",
+      "reviewer": "前厅主管",
+      "source": [
+        "F:D-05",
+        "H:C-06"
+      ],
+      "photo_policy": "suggested",
+      "app_ready_after_shift_confirmation": true,
+      "app_note": "可导入待启用，先填门店实际班次和任务时间窗。"
+    },
+    {
+      "code": "F19",
+      "department": "综合部",
+      "position": "销售经理",
+      "title": "客户挂账登记 催收与核销",
+      "schedule": "event",
+      "timing": "挂账发生时登记；月末核未结，次月10日之前到账",
+      "assignment": "person",
+      "steps": "按客户单位名挂账，及时对账和催收；个人自愿担保未结余额上限每人5000元，由财务核；收入与提成按财务确认的实际到账月及金额。",
+      "photo_count": 0,
+      "shots": "",
+      "other_evidence": "客户单位挂账、账龄、对账、银行/财务确认及催收编号。",
+      "reviewer": "财务／店长",
+      "source": [
+        "F:E-04及第末页挂账说明"
+      ],
+      "photo_policy": "none",
+      "app_ready_after_shift_confirmation": false,
+      "app_note": "保留原触发规则，现版 App 尚未支持此类自动派发。"
+    },
+    {
+      "code": "F20",
+      "department": "前厅部",
+      "position": "前厅接待",
+      "title": "客诉受理与移交",
+      "schedule": "event",
+      "timing": "接诉立即启动；按门店规定期限",
+      "assignment": "person",
+      "steps": "记录受理、安抚和影响范围；需升级的立即报主管，确认接手人；跟进整改、复核、回访并留结案说明。",
+      "photo_count": 0,
+      "shots": "",
+      "other_evidence": "客诉单、脱敏订单号、回访记录；能客观呈现的异常仅按专项要求留证。",
+      "reviewer": "前厅主管→前厅经理",
+      "source": [
+        "F:B-05,B-06,R-03"
+      ],
+      "photo_policy": "none",
+      "app_ready_after_shift_confirmation": false,
+      "app_note": "保留原触发规则，现版 App 尚未支持此类自动派发。"
+    },
+    {
+      "code": "H01",
+      "department": "客房部",
+      "position": "客房服务员",
+      "title": "净房铺床与客用品核验",
+      "schedule": "event",
+      "timing": "每间净房完成后、交查房前",
+      "assignment": "location",
+      "steps": "离店房布草一客一换；查平整、污渍、破损和毛发；按房型配置单补足用品。南昌店普通配置衣架8个（4裤架+4衣架），批准配置按房型单。",
+      "photo_count": 2,
+      "shots": "床尾斜拍整床，能看见枕套与被面；客用品或衣柜配置近景，按当天抽查重点取景。",
+      "other_evidence": "房号/脱敏编号、布草换洗记录、房型配置或经批准替代编号。",
+      "reviewer": "客房主管",
+      "source": [
+        "H:A-01,A-02,A-03,A-04,A-06,A-07,A-08,B-22"
+      ],
+      "photo_policy": "suggested",
+      "app_ready_after_shift_confirmation": false,
+      "app_note": "保留原触发规则，现版 App 尚未支持此类自动派发。"
+    },
+    {
+      "code": "H02",
+      "department": "客房部",
+      "position": "客房服务员",
+      "title": "净房卫生和设备功能",
+      "schedule": "event",
+      "timing": "每间净房完成后、交查房前",
+      "assignment": "location",
+      "steps": "按客房卫生清单查软装、家具、地面、卫浴、镜面、壶杯、客用电器和排水；确认无异味，发现问题立即返工或报修。",
+      "photo_count": 3,
+      "shots": "卫浴全景含洗手台与镜面；马桶、淋浴地面或地漏重点近景；壶杯区与托盘近景。",
+      "other_evidence": "房号、房态、故障及报修、返工记录；异味、排水和设备运行现场验证。",
+      "reviewer": "客房主管",
+      "source": [
+        "H:B-01,B-03,B-04,B-05,B-06,B-07,B-08,B-09,B-10,B-11,B-12,B-13,B-14,B-15,B-16,B-17,B-18,B-19,B-20,B-24,B-25"
+      ],
+      "photo_policy": "suggested",
+      "app_ready_after_shift_confirmation": false,
+      "app_note": "保留原触发规则，现版 App 尚未支持此类自动派发。"
+    },
+    {
+      "code": "H03",
+      "department": "客房部",
+      "position": "客房服务员",
+      "title": "洁污分区与五色抹布",
+      "schedule": "shift",
+      "timing": "班前备品及班后归位；按排班确认",
+      "assignment": "person",
+      "steps": "干净布草离地，回收与洁净分开；清洁剂标实物名；绿杯具、蓝淋浴间、黄镜面、咖啡马桶、红抹尘，分类使用且分开存放。",
+      "photo_count": 2,
+      "shots": "布草车洁污分区、离地存放；五色抹布及已标识清洁剂近景。",
+      "other_evidence": "卫生检查记录，疑似交叉污染先停用并登记。",
+      "reviewer": "客房主管",
+      "source": [
+        "H:A-05,B-21,B-23,R-01"
+      ],
+      "photo_policy": "suggested",
+      "app_ready_after_shift_confirmation": true,
+      "app_note": "可导入待启用，先填门店实际班次和任务时间窗。"
+    },
+    {
+      "code": "H04",
+      "department": "客房部",
+      "position": "客房服务员",
+      "title": "大清房床箱下专项",
+      "schedule": "event",
+      "timing": "按大清计划，完成后验收",
+      "assignment": "location",
+      "steps": "安全检查床箱下垃圾、积灰、污渍；登记房号和操作日期。有计划未抽到先补查，经核实无计划或无适用房登记不适用。",
+      "photo_count": 1,
+      "shots": "床箱下有足够照明的全景，能看清地面和边角。",
+      "other_evidence": "大清计划编号、房号、验收记录及不适用理由。",
+      "reviewer": "客房主管",
+      "source": [
+        "H:B-02"
+      ],
+      "photo_policy": "suggested",
+      "app_ready_after_shift_confirmation": false,
+      "app_note": "保留原触发规则，现版 App 尚未支持此类自动派发。"
+    },
+    {
+      "code": "H05",
+      "department": "客房部",
+      "position": "PA保洁",
+      "title": "外围 大堂和电梯楼梯清洁",
+      "schedule": "shift",
+      "timing": "按当班责任点位及频次",
+      "assignment": "location",
+      "steps": "清理外围地面、电梯门和轿厢、楼梯及走廊；擦拭资料架、展示柜、灯具和装饰，整理绿植；外立面只从安全位置目视检查。",
+      "photo_count": 2,
+      "shots": "责任点位全景；当班重点边角、门框或展示面近景。",
+      "other_evidence": "公区巡查清单；灯具和外立面缺损转报工程。",
+      "reviewer": "客房主管",
+      "source": [
+        "H:C-01,C-02,C-03,C-04,C-05,C-07,C-08,C-09,C-14,C-15"
+      ],
+      "photo_policy": "suggested",
+      "app_ready_after_shift_confirmation": false,
+      "app_note": "待按公厕与其他公区划分点位后派发，避免在同一个点位同时生成两类任务。"
+    },
+    {
+      "code": "H06",
+      "department": "客房部",
+      "position": "PA保洁",
+      "title": "公共卫生间清洁及补充",
+      "schedule": "shift",
+      "timing": "按当班巡检频次；空场时拍照",
+      "assignment": "location",
+      "steps": "检查气味、地面、便器、洗手台、烘手设备及用品；排污、补用品；堵塞、漏水或溢水先做安全隔离并报修。",
+      "photo_count": 2,
+      "shots": "空厕洗手台与地面全景；用品补齐和洁具重点近景。",
+      "other_evidence": "公厕巡检、消杀、补充与报修记录；异味、烘手及排水现场确认。",
+      "reviewer": "客房主管",
+      "source": [
+        "H:C-10,C-11,C-12,C-13"
+      ],
+      "photo_policy": "suggested",
+      "app_ready_after_shift_confirmation": false,
+      "app_note": "待按公厕与其他公区划分点位后派发，避免在同一个点位同时生成两类任务。"
+    },
+    {
+      "code": "H07",
+      "department": "客房部",
+      "position": "PA保洁",
+      "title": "公区通道及设施异常移交",
+      "schedule": "event",
+      "timing": "发现占堵、漏水或故障立即",
+      "assignment": "location",
+      "steps": "先提醒和安全隔离；沟通安保/工程，跟踪复查，记录清洁与工程责任。",
+      "photo_count": 2,
+      "shots": "异常点位的全景及近景；整改后用同一角度补拍。",
+      "other_evidence": "通知记录、工程单号、临时措施和关闭人。",
+      "reviewer": "客房主管／客房经理",
+      "source": [
+        "H:C-04,C-06,C-13,R-03"
+      ],
+      "photo_policy": "suggested",
+      "app_ready_after_shift_confirmation": false,
+      "app_note": "保留原触发规则，现版 App 尚未支持此类自动派发。"
+    },
+    {
+      "code": "H08",
+      "department": "客房部",
+      "position": "客房主管",
+      "title": "当班查房 返工与放房",
+      "schedule": "shift",
+      "timing": "当班查房及释放前；时刻按排班确认",
+      "assignment": "lead",
+      "steps": "查清洁质量、布草、用品、异味和设备；记录查房合格、返工；核验维修房报备和净房释放，复查合格后按流程更新房态。",
+      "photo_count": 1,
+      "shots": "当班代表性查房点位水印照；需返工的房间按问题另留同角度整改照。",
+      "other_evidence": "查房、返工、PMS房态及报修记录。",
+      "reviewer": "客房经理",
+      "source": [
+        "H:B-25,R-03",
+        "KS:§三、§四"
+      ],
+      "photo_policy": "required",
+      "app_ready_after_shift_confirmation": false,
+      "app_note": "要求水印，待按原件配置水印证据。"
+    },
+    {
+      "code": "H09",
+      "department": "客房部",
+      "position": "客房主管",
+      "title": "班组培训 抽查或问题复盘",
+      "schedule": "weekly",
+      "timing": "每周1次；具体日按门店安排",
+      "assignment": "lead",
+      "steps": "围绕做房、查房、布草用品、响应、安全卫生和整改安排培训、现场抽查或复盘，跟进责任人和整改。",
+      "photo_count": 1,
+      "shots": "培训或抽查现场水印照片；原确认书也允许相应水印视频。",
+      "other_evidence": "主题、人员、抽查/整改和复核记录。",
+      "reviewer": "客房经理",
+      "source": [
+        "KS:§二、§三"
+      ],
+      "photo_policy": "required",
+      "app_ready_after_shift_confirmation": false,
+      "app_note": "保留原触发规则，现版 App 尚未支持此类自动派发。"
+    },
+    {
+      "code": "H10",
+      "department": "客房部",
+      "position": "客房主管",
+      "title": "布草用品交接 盘点与追损",
+      "schedule": "monthly",
+      "timing": "领发回收随班登记；按月盘点，差异当月处理",
+      "assignment": "lead",
+      "steps": "核对送洗、回收、领用、报损、库存及楼层用量；发现差异查原因。客责赔偿按价格表；未赔付留确认并交财务按采购成本入账。",
+      "photo_count": 1,
+      "shots": "盘点点位及实物可拍水印照作为辅助，差异品可补近景。",
+      "other_evidence": "盘点表、洗涤交接、领用、损耗、赔偿/未赔付和财务入账。",
+      "reviewer": "客房经理／财务",
+      "source": [
+        "H:A说明",
+        "KS:§二、§三"
+      ],
+      "photo_policy": "suggested",
+      "app_ready_after_shift_confirmation": false,
+      "app_note": "保留原触发规则，现版 App 尚未支持此类自动派发。"
+    },
+    {
+      "code": "H11",
+      "department": "客房部",
+      "position": "客房主管",
+      "title": "客房 公区月度质检组织",
+      "schedule": "day25",
+      "timing": "每月25日；月末补核",
+      "assignment": "lead",
+      "steps": "按A至C组织统一质检；抽不少于3间已清洁房，尽量覆盖不同楼层、房型和员工，另核大清房、公区；记录房态、点位、样本和整改。",
+      "photo_count": 2,
+      "shots": "每个代表样本/问题用水印照；可先拍整床及卫浴，公区或专项按对应点位单独留证。",
+      "other_evidence": "逐项质检表、抽样清单、问题和复查编号。至少3间按样本分别留证。",
+      "reviewer": "客房经理确认→店长",
+      "source": [
+        "H:说明,A-C",
+        "KM:§三",
+        "KS:§三"
+      ],
+      "photo_policy": "required",
+      "app_ready_after_shift_confirmation": false,
+      "app_note": "保留原触发规则，现版 App 尚未支持此类自动派发。"
+    },
+    {
+      "code": "H12",
+      "department": "客房部",
+      "position": "客房经理",
+      "title": "房态 可售房及关键排班复核",
+      "schedule": "shift",
+      "timing": "每日核对；高峰期、变更时补核",
+      "assignment": "lead",
+      "steps": "复核可售房日报、维修报备、房态异常及高峰放房；管理岗关键班保持覆盖，缺岗记录补位及影响。",
+      "photo_count": 0,
+      "shots": "",
+      "other_evidence": "PMS房态、可售房日报、报修、排班及出勤。",
+      "reviewer": "店长",
+      "source": [
+        "H:B-25,R-03",
+        "KM:§三、§四"
+      ],
+      "photo_policy": "none",
+      "app_ready_after_shift_confirmation": false,
+      "app_note": "凭记录或观察验收，现版 App 需要支持零照片和凭据编号。"
+    },
+    {
+      "code": "H13",
+      "department": "客房部",
+      "position": "客房经理",
+      "title": "带教 现场抽查与整改闭环",
+      "schedule": "weekly",
+      "timing": "每周至少1次",
+      "assignment": "lead",
+      "steps": "组织员工培训、现场抽查并跟踪质检问题，逐项明确责任、时限、复核及关闭。",
+      "photo_count": 1,
+      "shots": "培训演示、现场抽查或整改点位的水印照片；确认书也允许相应水印视频。",
+      "other_evidence": "培训、抽查、整改和复核资料。",
+      "reviewer": "店长",
+      "source": [
+        "KM:§三"
+      ],
+      "photo_policy": "required",
+      "app_ready_after_shift_confirmation": false,
+      "app_note": "保留原触发规则，现版 App 尚未支持此类自动派发。"
+    },
+    {
+      "code": "H14",
+      "department": "客房部",
+      "position": "客房经理",
+      "title": "客房和公区月度质检确认",
+      "schedule": "monthend",
+      "timing": "25日例检后，月末补核并确认",
+      "assignment": "lead",
+      "steps": "核对A+B+C统一质检，按样本核有效分母与剔除；核对大清、公区、报修及整改，向店长提交月度结果。",
+      "photo_count": 0,
+      "shots": "",
+      "other_evidence": "引用原水印照编号、统一质检表、核定得分/应得及整改复核。",
+      "reviewer": "店长",
+      "source": [
+        "H:说明及月度计分",
+        "KM:§三",
+        "KS:§三"
+      ],
+      "photo_policy": "none",
+      "app_ready_after_shift_confirmation": false,
+      "app_note": "保留原触发规则，现版 App 尚未支持此类自动派发。"
+    },
+    {
+      "code": "H15",
+      "department": "客房部",
+      "position": "客房经理",
+      "title": "客房差评 客诉与红线专项",
+      "schedule": "event",
+      "timing": "发生时启动；月末按确认范围汇总",
+      "assignment": "lead",
+      "steps": "按受理、安抚、归因、整改、复核、回访和归档闭环；核对客房责任差评，同单同问题只计一次。重大情形报店长按适用确认书书面复核。",
+      "photo_count": 1,
+      "shots": "能客观呈现的房间卫生、设施或整改问题留原始水印照；无实际可拍点用原始凭据。",
+      "other_evidence": "脱敏订单、官方平台记录、客诉单、维修或检查资料、书面结论。",
+      "reviewer": "店长／经营管理部",
+      "source": [
+        "H:R-01,R-02,R-03,R-04",
+        "KM:§四",
+        "KS:§四"
+      ],
+      "photo_policy": "conditional",
+      "app_ready_after_shift_confirmation": false,
+      "app_note": "保留原触发规则，现版 App 尚未支持此类自动派发。"
+    },
+    {
+      "code": "H16",
+      "department": "客房部",
+      "position": "工程",
+      "title": "设施故障 隔离与恢复",
+      "schedule": "event",
+      "timing": "接到报修即处置；复测合格后交接",
+      "assignment": "location",
+      "steps": "接单核验并确认影响；按门店流程停用/隔离并通知控制房态；处置后复测，交客房经理复核恢复条件。",
+      "photo_count": 2,
+      "shots": "同点位维修前异常及维修后状态各一张，风险点从安全位置拍。",
+      "other_evidence": "工单、时间、点位、复测结果、房态和关闭人。",
+      "reviewer": "客房主管／客房经理",
+      "source": [
+        "H:B-12,B-25,C-04,C-06,C-13,R-03",
+        "F:D-03"
+      ],
+      "photo_policy": "suggested",
+      "app_ready_after_shift_confirmation": false,
+      "app_note": "保留原触发规则，现版 App 尚未支持此类自动派发。"
+    },
+    {
+      "code": "H17",
+      "department": "客房部",
+      "position": "客房主管",
+      "title": "消毒间与交叉污染异常",
+      "schedule": "event",
+      "timing": "日常抽查；发现异常立即处置",
+      "assignment": "location",
+      "steps": "查消毒分区、五色抹布、消毒柜及记录；发现疑似污染或未消毒用品用于对客服务，立即停用、登记并报客房经理。",
+      "photo_count": 1,
+      "shots": "消毒间分区、设备状态或隔离点的水印照，异常整改后补同角度。",
+      "other_evidence": "消毒运行、异常处置、责任认定及复验记录。",
+      "reviewer": "客房经理→店长",
+      "source": [
+        "H:B-23,R-01,R-02",
+        "KS:§二、§四"
+      ],
+      "photo_policy": "conditional",
+      "app_ready_after_shift_confirmation": false,
+      "app_note": "保留原触发规则，现版 App 尚未支持此类自动派发。"
+    },
+    {
+      "code": "D01",
+      "department": "餐饮部",
+      "position": "勤杂",
+      "title": "餐厅开档卫生与设施",
+      "schedule": "shift",
+      "timing": "早餐开餐前；时刻按店内排班",
+      "assignment": "lead",
+      "steps": "清洁门窗墙地面、桌椅、备餐台、台布、餐具、垃圾桶、自助设备和水垢；查灯具和冰柜可用，故障依影响停用并报修。",
+      "photo_count": 2,
+      "shots": "空场餐区全景含桌面、地面；备餐台、餐具及自助设备清洁重点。",
+      "other_evidence": "开档检查、设备报修和停用记录；气味以现场确认。",
+      "reviewer": "副厨",
+      "source": [
+        "D:A-01,A-02,A-03,A-04,A-05,A-06,A-07"
+      ],
+      "photo_policy": "suggested",
+      "app_ready_after_shift_confirmation": true,
+      "app_note": "可导入待启用，先填门店实际班次和任务时间窗。"
+    },
+    {
+      "code": "D02",
+      "department": "餐饮部",
+      "position": "勤杂",
+      "title": "厨房收档清洁与用品归位",
+      "schedule": "shift",
+      "timing": "早餐收档后；时刻按店内排班",
+      "assignment": "lead",
+      "steps": "清洁灶台、油烟机、地面、工具、排水沟和调味台；覆盖调味品，分区存放包装及已消毒餐具；移走私物，记录防虫设施异常。",
+      "photo_count": 2,
+      "shots": "清洁后灶台和地面全景；刀具案板、封盖或清洁餐具区近景。",
+      "other_evidence": "清洁和消毒台账、报修单。",
+      "reviewer": "副厨",
+      "source": [
+        "D:B-01,B-04,B-05,B-06,B-08,D-04"
+      ],
+      "photo_policy": "suggested",
+      "app_ready_after_shift_confirmation": true,
+      "app_note": "可导入待启用，先填门店实际班次和任务时间窗。"
+    },
+    {
+      "code": "D03",
+      "department": "餐饮部",
+      "position": "勤杂",
+      "title": "餐具清洗消毒与存放",
+      "schedule": "shift",
+      "timing": "餐具清洗消毒完成后；按班次",
+      "assignment": "person",
+      "steps": "按本店要求清洗、消毒和存放；核消毒柜运行及人员记录，避免二次污染。",
+      "photo_count": 1,
+      "shots": "消毒柜运行状态或已消毒餐具的存放区域，勿拍人员信息。",
+      "other_evidence": "消毒记录含班次和责任人，设备异常有处理与复查。",
+      "reviewer": "副厨",
+      "source": [
+        "D:B-08,D-01"
+      ],
+      "photo_policy": "suggested",
+      "app_ready_after_shift_confirmation": true,
+      "app_note": "可导入待启用，先填门店实际班次和任务时间窗。"
+    },
+    {
+      "code": "D04",
+      "department": "餐饮部",
+      "position": "明档",
+      "title": "早餐开档品类与摆台",
+      "schedule": "shift",
+      "timing": "开餐前点数；时刻按本店早餐排班",
+      "assignment": "lead",
+      "steps": "按C-01至C-09逐项点数，按门店要求核温度、摆台及取餐工具；缺品登记档口、时间及经报备的替代。 原配置为热煲6个（5热菜、1主食）、粥2款、小菜3个、蒸点8款、炸品6个、浇头3种、调料9种、面包糕点9款、饮品4款（含牛奶）、茶饮6种、燕麦2种、沙拉4种、酸奶1种、切水果3种、整水果3种、现煮主食3款（面条、粉、馄饨）。",
+      "photo_count": 3,
+      "shots": "热菜/粥档全景；蒸点/炸品与现煮档代表图；冷台/面包/饮品代表图。全档位仍按清单点数。",
+      "other_evidence": "分档点数、配置及替代报备、温度记录。",
+      "reviewer": "副厨",
+      "source": [
+        "D:A-08,C-01,C-02,C-03,C-04,C-05,C-06,C-07,C-08,C-09"
+      ],
+      "photo_policy": "suggested",
+      "app_ready_after_shift_confirmation": true,
+      "app_note": "可导入待启用，先填门店实际班次和任务时间窗。"
+    },
+    {
+      "code": "D05",
+      "department": "餐饮部",
+      "position": "明档",
+      "title": "早餐补餐与空盘记录",
+      "schedule": "event",
+      "timing": "早餐营业中，重点为9:30前",
+      "assignment": "location",
+      "steps": "9:30前核在供食品不少于1/4盆，及时补餐；空盘记录档口、起止和补齐时间。空盘超过5分钟按原质检处理，已按缺品计扣的同一事实不重复。",
+      "photo_count": 2,
+      "shots": "异常空盘与补齐后的同点位照片各一张，用时间记录证明时长。",
+      "other_evidence": "档口、开空、补齐时间与处置人；正常巡查按勾检。",
+      "reviewer": "副厨",
+      "source": [
+        "D:A-08,C-10"
+      ],
+      "photo_policy": "conditional",
+      "app_ready_after_shift_confirmation": false,
+      "app_note": "保留原触发规则，现版 App 尚未支持此类自动派发。"
+    },
+    {
+      "code": "D06",
+      "department": "餐饮部",
+      "position": "明档",
+      "title": "早餐服务响应及投诉交接",
+      "schedule": "event",
+      "timing": "营业过程按服务发生时点",
+      "assignment": "person",
+      "steps": "客人呼唤5秒内回应，主动指座、倒水并介绍档口；礼貌沟通，收到投诉登记并移交；离席后3分钟内撤走空盘，由当班分工落实。",
+      "photo_count": 0,
+      "shots": "",
+      "other_evidence": "主管现场计时/抽查；投诉受理、处理、反馈和关闭记录。",
+      "reviewer": "副厨",
+      "source": [
+        "D:E-01,E-02,E-03,E-04,E-05"
+      ],
+      "photo_policy": "none",
+      "app_ready_after_shift_confirmation": false,
+      "app_note": "保留原触发规则，现版 App 尚未支持此类自动派发。"
+    },
+    {
+      "code": "D07",
+      "department": "餐饮部",
+      "position": "勤杂",
+      "title": "餐中撤盘与清台",
+      "schedule": "event",
+      "timing": "客人离座后3分钟内撤走空盘",
+      "assignment": "person",
+      "steps": "按当班分工及时撤盘清台，保持桌下无垃圾；发现餐具缺口、污渍或安全异常时更换并报告。",
+      "photo_count": 0,
+      "shots": "",
+      "other_evidence": "现场抽查、异物或投诉移交，用原事件编号。",
+      "reviewer": "副厨",
+      "source": [
+        "D:A-03,A-04,E-03,E-05"
+      ],
+      "photo_policy": "none",
+      "app_ready_after_shift_confirmation": false,
+      "app_note": "保留原触发规则，现版 App 尚未支持此类自动派发。"
+    },
+    {
+      "code": "D08",
+      "department": "餐饮部",
+      "position": "副厨",
+      "title": "冷藏分区 温度与原料标签",
+      "schedule": "shift",
+      "timing": "班前及本店规定温度检查点；时刻按排班",
+      "assignment": "lead",
+      "steps": "查冰柜清洁积霜、生熟及成品半成品分区；开封原料妥善覆盖，核实品名、批次、日期、期限和保存条件；温度异常及时处置和复查。",
+      "photo_count": 2,
+      "shots": "冷柜内分区全景；实际温度示值或批次标签近景。",
+      "other_evidence": "冷藏冷冻实测温度、采购批次、异常及复查记录。",
+      "reviewer": "厨师长",
+      "source": [
+        "D:B-02,B-03,B-09,D-02,R-01,R-03"
+      ],
+      "photo_policy": "suggested",
+      "app_ready_after_shift_confirmation": true,
+      "app_note": "可导入待启用，先填门店实际班次和任务时间窗。"
+    },
+    {
+      "code": "D09",
+      "department": "餐饮部",
+      "position": "副厨",
+      "title": "食品留样和防虫设施",
+      "schedule": "shift",
+      "timing": "适用时按本店留样与巡检要求；时刻按排班",
+      "assignment": "lead",
+      "steps": "核留样容器、标签、洁净分区、保存条件、时长及处置；巡查灭蝇灯、风幕机、操作储存区、地沟，异常记录并报修。",
+      "photo_count": 1,
+      "shots": "留样区域与标签代表图，或当天异常设施近景；现场留样以适用标准执行。",
+      "other_evidence": "留样、设施维护、虫害处置和复查记录。",
+      "reviewer": "厨师长",
+      "source": [
+        "D:B-06,B-07,B-10,D-03,D-04"
+      ],
+      "photo_policy": "suggested",
+      "app_ready_after_shift_confirmation": true,
+      "app_note": "可导入待启用，先填门店实际班次和任务时间窗。"
+    },
+    {
+      "code": "D10",
+      "department": "餐饮部",
+      "position": "副厨",
+      "title": "当班晨检 分工与补位",
+      "schedule": "shift",
+      "timing": "早餐关键时段开档前、交接时",
+      "assignment": "lead",
+      "steps": "核适用证照状态与晨检，按要求处理异常上岗；确认明档、勤杂分工和缺岗补位，保留开档、收档交接。",
+      "photo_count": 0,
+      "shots": "",
+      "other_evidence": "晨检和适用证照原记录、排班、出勤、补位及交接编号。",
+      "reviewer": "厨师长",
+      "source": [
+        "D:D-05,R-04",
+        "CH:§二、§五"
+      ],
+      "photo_policy": "none",
+      "app_ready_after_shift_confirmation": false,
+      "app_note": "凭记录或观察验收，现版 App 需要支持零照片和凭据编号。"
+    },
+    {
+      "code": "D11",
+      "department": "餐饮部",
+      "position": "副厨",
+      "title": "食品异常停用 隔离与复验",
+      "schedule": "event",
+      "timing": "发现过期、冷链、虫害、交叉污染或食源性疑虑立即",
+      "assignment": "lead",
+      "steps": "先停用并隔离受影响食品/设备；记录批次、数量、位置、影响与处置，保全原始采购、出品、留样等记录；立即通知厨师长，复验后按核准决定恢复。",
+      "photo_count": 2,
+      "shots": "安全可拍时保留隔离点位全景与批次/标签近景，后续复查按同点位补拍。",
+      "other_evidence": "专项编号、出品/供货/留样原记录、处置和复查结论。",
+      "reviewer": "厨师长→店长",
+      "source": [
+        "D:B-10,E-05,R-01,R-02,R-03,R-04",
+        "CH:§四"
+      ],
+      "photo_policy": "conditional",
+      "app_ready_after_shift_confirmation": false,
+      "app_note": "保留原触发规则，现版 App 尚未支持此类自动派发。"
+    },
+    {
+      "code": "D12",
+      "department": "餐饮部",
+      "position": "副厨",
+      "title": "餐饮月度质检组织",
+      "schedule": "day25",
+      "timing": "每月25日，至少看一次早餐营业；月末补核",
+      "assignment": "lead",
+      "steps": "按A至E逐项检查，登记抽查时段、档口、补餐及整改；回看当月采购、卫生、温度等记录，追踪漏查及待核。",
+      "photo_count": 2,
+      "shots": "代表性档口营业摆台、厨房卫生/温度代表点位；缺品、虫害等按各专项留证。",
+      "other_evidence": "检查表、样本、原始温度/采购记录、问题和复查编号。",
+      "reviewer": "厨师长确认→店长",
+      "source": [
+        "D:说明,A-E",
+        "CH:§二"
+      ],
+      "photo_policy": "suggested",
+      "app_ready_after_shift_confirmation": false,
+      "app_note": "保留原触发规则，现版 App 尚未支持此类自动派发。"
+    },
+    {
+      "code": "D13",
+      "department": "餐饮部",
+      "position": "厨师长",
+      "title": "早餐供餐现场复核",
+      "schedule": "shift",
+      "timing": "早餐营业期；保留9:30前补餐检查点",
+      "assignment": "lead",
+      "steps": "复核品类、摆台、食品温度、备量、空盘和服务，组织副厨补位、明档补餐；客户食品疑虑立即提级。",
+      "photo_count": 1,
+      "shots": "当班代表性档口与在供食品，可见备量和取餐工具；异常用专项编号。",
+      "other_evidence": "开档清单、温度、补餐及交接记录。",
+      "reviewer": "店长",
+      "source": [
+        "D:A-08,C-01,C-10,E-05",
+        "CH:§二"
+      ],
+      "photo_policy": "suggested",
+      "app_ready_after_shift_confirmation": true,
+      "app_note": "可导入待启用，先填门店实际班次和任务时间窗。"
+    },
+    {
+      "code": "D14",
+      "department": "餐饮部",
+      "position": "厨师长",
+      "title": "餐饮月度培训与带教",
+      "schedule": "monthly",
+      "timing": "每月2次；具体日按排班",
+      "assignment": "lead",
+      "steps": "选定主题并组织培训，留签到及现场抽查或整改记录；覆盖出品、安全、服务和班组问题。",
+      "photo_count": 1,
+      "shots": "培训现场或操作演示画面，避免拍摄员工证件、签到个人信息。",
+      "other_evidence": "培训主题、签到、抽查或整改记录。",
+      "reviewer": "店长",
+      "source": [
+        "CH:§二"
+      ],
+      "photo_policy": "suggested",
+      "app_ready_after_shift_confirmation": false,
+      "app_note": "保留原触发规则，现版 App 尚未支持此类自动派发。"
+    },
+    {
+      "code": "D15",
+      "department": "餐饮部",
+      "position": "厨师长",
+      "title": "早餐单耗与月末盘点",
+      "schedule": "monthend",
+      "timing": "月初确认目标；月末盘点、核用量和实际核销",
+      "assignment": "lead",
+      "steps": "会同财务确认同口径目标；核实际核销人次及食材耗用、净领退和报损。完成实物与账册盘点、差异归因、复核和处理。零人次或无差异依确认书由财务核实。",
+      "photo_count": 0,
+      "shots": "",
+      "other_evidence": "核销台账、耗用成本、盘点/报损、差异说明和财务确认。",
+      "reviewer": "财务→店长",
+      "source": [
+        "CH:§二、§三、§五"
+      ],
+      "photo_policy": "none",
+      "app_ready_after_shift_confirmation": false,
+      "app_note": "保留原触发规则，现版 App 尚未支持此类自动派发。"
+    },
+    {
+      "code": "D16",
+      "department": "餐饮部",
+      "position": "厨师长",
+      "title": "月末质检确认与红线复核提报",
+      "schedule": "monthend",
+      "timing": "月末汇总；疑似风险即时上报",
+      "assignment": "lead",
+      "steps": "确认五模块质检、出品与整改，核证据和重要缺口；重大食品安全、监管、造假或复发按专项报店长，等待书面认定后进入绩效核算。",
+      "photo_count": 0,
+      "shots": "",
+      "other_evidence": "月度质检表、专项原证、出品台账、培训和书面复核结果。",
+      "reviewer": "店长／财务",
+      "source": [
+        "D:R-01,R-02,R-03,R-04及月度汇总",
+        "CH:§二、§四、§五"
+      ],
+      "photo_policy": "none",
+      "app_ready_after_shift_confirmation": false,
+      "app_note": "保留原触发规则，现版 App 尚未支持此类自动派发。"
+    },
+    {
+      "code": "M01",
+      "department": "综合部",
+      "position": "店长",
+      "title": "部门质检签认与季度汇总",
+      "schedule": "quarter",
+      "timing": "每月复核签认；季度汇总确认结果",
+      "assignment": "lead",
+      "steps": "复核三部门25日样本、月末补核与整改；缺样或原因待核先补证；按公司确认的月度综合质检结果汇总季度质检资料。",
+      "photo_count": 0,
+      "shots": "",
+      "other_evidence": "各部门签认表、剔除依据、专项和整改复查编号。",
+      "reviewer": "公司授权复核人",
+      "source": [
+        "F:说明",
+        "H:说明",
+        "D:说明",
+        "M:月度汇总"
+      ],
+      "photo_policy": "none",
+      "app_ready_after_shift_confirmation": false,
+      "app_note": "保留原触发规则，现版 App 尚未支持此类自动派发。"
+    },
+    {
+      "code": "M02",
+      "department": "综合部",
+      "position": "店长",
+      "title": "专项红线和重大投诉复核",
+      "schedule": "event",
+      "timing": "发现时按应急流程；确认后归档",
+      "assignment": "lead",
+      "steps": "核事实、影响、责任及原证；记录待复核、成立或不成立；按适用确认书和授权流程签认后核算。月底检查同一事实有无重复扣分。",
+      "photo_count": 0,
+      "shots": "",
+      "other_evidence": "专项单、原始凭据、部门归因和书面结论；绩效结果与原始质检留痕分开核对。",
+      "reviewer": "经营管理部／公司授权人",
+      "source": [
+        "F:重点风险",
+        "H:重点风险",
+        "D:重点风险",
+        "KM:§四",
+        "KS:§四",
+        "CH:§四"
+      ],
+      "photo_policy": "none",
+      "app_ready_after_shift_confirmation": false,
+      "app_note": "保留原触发规则，现版 App 尚未支持此类自动派发。"
+    },
+    {
+      "code": "M03",
+      "department": "综合部",
+      "position": "财务",
+      "title": "账务 班次与成本资料复核",
+      "schedule": "monthend",
+      "timing": "当班异常按件；月末复核汇总",
+      "assignment": "lead",
+      "steps": "核前台错账、退款、发票及挂账原证；核布草损耗入账和餐饮单耗、盘点差异及报损。按业务编号去重，空白待核与确认0分开。",
+      "photo_count": 0,
+      "shots": "",
+      "other_evidence": "财务原凭、PMS/POS和交接复核台账；仅登记脱敏编号。",
+      "reviewer": "店长／经营管理部",
+      "source": [
+        "F:E-01,E-02,E-03,E-04,R-02",
+        "KS:§三",
+        "CH:§三、§五",
+        "M:各岗位页"
+      ],
+      "photo_policy": "none",
+      "app_ready_after_shift_confirmation": false,
+      "app_note": "保留原触发规则，现版 App 尚未支持此类自动派发。"
+    },
+    {
+      "code": "M04",
+      "department": "综合部",
+      "position": "经营管理部",
+      "title": "OTA 专项及绩效复核归档",
+      "schedule": "monthend",
+      "timing": "月末复核；申诉按原岗位文件时限",
+      "assignment": "lead",
+      "steps": "复核平台月末评分、缺项、差评归因和整改，按授权配合红线、岗位胜任力和申诉复核。客房两岗收到结果后3个工作日内书面申诉，一般事项5个工作日复核。",
+      "photo_count": 0,
+      "shots": "",
+      "other_evidence": "平台截图/原证编号、复盘、整改、书面复核及签认可追溯。",
+      "reviewer": "店长／公司授权人",
+      "source": [
+        "F:B-08",
+        "M:前厅OTA取数",
+        "KM:§五、§六",
+        "KS:§五、§六",
+        "CH:§五"
+      ],
+      "photo_policy": "none",
+      "app_ready_after_shift_confirmation": false,
+      "app_note": "保留原触发规则，现版 App 尚未支持此类自动派发。"
+    }
+  ],
+  "checkpoints": [
+    {
+      "source": "F",
+      "code": "A-01",
+      "title": "工装与工牌",
+      "standard": "工装、鞋袜及工牌干净整齐，发型、指甲及饰物符合本店工装服务要求。",
+      "score": 3.0,
+      "original_review": "",
+      "sop_codes": [
+        "F01"
+      ]
+    },
+    {
+      "source": "F",
+      "code": "A-02",
+      "title": "迎宾与迅速响应",
+      "standard": "客人进入大堂时主动关注，适当距离问候。听到呼唤后5秒内口头或示意回应，使用礼貌用语。",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "F04"
+      ]
+    },
+    {
+      "source": "F",
+      "code": "A-03",
+      "title": "产品与交通指引",
+      "standard": "能说明客房、早餐、陶瓷手绘等项目的价格、时段及办理方式，并能给出南昌西站、机场等交通指引。",
+      "score": 3.0,
+      "original_review": "",
+      "sop_codes": [
+        "F01"
+      ]
+    },
+    {
+      "source": "F",
+      "code": "A-04",
+      "title": "电话与预订",
+      "standard": "电话三声内接听，礼貌询问需求。核对日期、房型、间数、晚数，登记联系人、联系方式及特殊需求。",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "F04"
+      ]
+    },
+    {
+      "source": "F",
+      "code": "B-01",
+      "title": "预抵联系与企业微信",
+      "standard": "按预抵名单致电核实到店时间、人数及特殊需求，使用前台客服企业微信添加客人为好友，填《预抵联系表》。未联系成功时记录原因。",
+      "score": 5.0,
+      "original_review": "",
+      "sop_codes": [
+        "F05",
+        "F11"
+      ]
+    },
+    {
+      "source": "F",
+      "code": "B-02",
+      "title": "到店接待流程",
+      "standard": "入住时说明房型及费用、押金等信息，完成收款制卡及路线指引。通过订单或当班记录抽查接待流程。",
+      "score": 4.0,
+      "original_review": "",
+      "sop_codes": [
+        "F04"
+      ]
+    },
+    {
+      "source": "F",
+      "code": "B-03",
+      "title": "入住15分钟关怀",
+      "standard": "使用前台客服企微添加客人为好友后15分钟内询问入住体验，抽核《入住15分钟关怀表》的添加时间、关怀时间、反馈及处理结果。",
+      "score": 5.0,
+      "original_review": "",
+      "sop_codes": [
+        "F06",
+        "F11"
+      ]
+    },
+    {
+      "source": "F",
+      "code": "B-04",
+      "title": "离店回访",
+      "standard": "离店后电话回访，登记回访时间、体验、问题和跟进结果。未联系到的客人保留联系记录。",
+      "score": 5.0,
+      "original_review": "",
+      "sop_codes": [
+        "F07",
+        "F11"
+      ]
+    },
+    {
+      "source": "F",
+      "code": "B-05",
+      "title": "投诉受理与闭环",
+      "standard": "核对受理、安抚、责任归因、整改、复核、回访和留存。尚无实际客诉时抽查员工是否掌握受理、升级和交接流程。",
+      "score": 4.0,
+      "original_review": "",
+      "sop_codes": [
+        "F20"
+      ]
+    },
+    {
+      "source": "F",
+      "code": "B-06",
+      "title": "未完成服务交接",
+      "standard": "特殊需求、未完关怀、回访及投诉在交接时写明当前进展、接手人和下一步，并能追溯后续完成情况。",
+      "score": 5.0,
+      "original_review": "",
+      "sop_codes": [
+        "F06",
+        "F07",
+        "F11",
+        "F20"
+      ]
+    },
+    {
+      "source": "F",
+      "code": "B-07",
+      "title": "好评与提成取证",
+      "standard": "按订单核实平台评价、实际取得人和档位，同一评价只计一次。携程优质档须文字不少于15字且配图不少于4张。",
+      "score": 4.0,
+      "original_review": "",
+      "sop_codes": [
+        "F10"
+      ]
+    },
+    {
+      "source": "F",
+      "code": "B-08",
+      "title": "OTA复盘与整改",
+      "standard": "查最近一个已完成月份的各渠道月末评分截图、部门复盘及责任整改记录，核对统计表和经营管理复核记录。",
+      "score": 3.0,
+      "original_review": "",
+      "sop_codes": [
+        "F16",
+        "M04"
+      ]
+    },
+    {
+      "source": "F",
+      "code": "C-01",
+      "title": "实名登记和系统记录",
+      "standard": "抽查证件核验、一人一证、入住信息录入及公安系统上传情况。凭据仅记录订单号或脱敏编号。",
+      "score": 6.0,
+      "original_review": "",
+      "sop_codes": [
+        "F08"
+      ]
+    },
+    {
+      "source": "F",
+      "code": "C-02",
+      "title": "未成年人入住",
+      "standard": "抽查按本店核定流程完成身份核验、询问、记录和异常上报。无实际适用订单时可抽查员工演练并注明。",
+      "score": 5.0,
+      "original_review": "",
+      "sop_codes": [
+        "F08"
+      ]
+    },
+    {
+      "source": "F",
+      "code": "C-03",
+      "title": "访客登记和放行",
+      "standard": "按现行访客流程核对访客登记、入住客人确认及异常上报记录，避免未核实放行。",
+      "score": 5.0,
+      "original_review": "",
+      "sop_codes": [
+        "F08"
+      ]
+    },
+    {
+      "source": "F",
+      "code": "C-04",
+      "title": "制卡与客人隐私",
+      "standard": "查验补卡授权、房态冲突处理以及入住信息查询、披露权限；出现开重房、违规制卡或信息泄露立即登记专项复核。",
+      "score": 4.0,
+      "original_review": "",
+      "sop_codes": [
+        "F08"
+      ]
+    },
+    {
+      "source": "F",
+      "code": "D-01",
+      "title": "接待台与水吧",
+      "standard": "台面、水吧、抽屉和值班区保持整洁。抽屉物品分类摆放，交班后及时收妥私人物品。",
+      "score": 3.0,
+      "original_review": "",
+      "sop_codes": [
+        "F02"
+      ]
+    },
+    {
+      "source": "F",
+      "code": "D-02",
+      "title": "大堂与客用休息区",
+      "standard": "前台负责对客区域巡看、发现问题及时通知PA并确认结果。公区实际洁净度按客房部公区项目检查。",
+      "score": 3.0,
+      "original_review": "",
+      "sop_codes": [
+        "F03"
+      ]
+    },
+    {
+      "source": "F",
+      "code": "D-03",
+      "title": "设备与线材",
+      "standard": "电线、插座和设备无裸露隐患，使用状态正常；异常有报修、隔离或替代措施及复核记录。",
+      "score": 3.0,
+      "original_review": "",
+      "sop_codes": [
+        "F03",
+        "H16"
+      ]
+    },
+    {
+      "source": "F",
+      "code": "D-04",
+      "title": "大堂运行设置",
+      "standard": "背景音乐、香氛、照明与空调符合本店当班标准，音量不影响对话，客诉和异常及时调整。",
+      "score": 3.0,
+      "original_review": "",
+      "sop_codes": [
+        "F03"
+      ]
+    },
+    {
+      "source": "F",
+      "code": "D-05",
+      "title": "安保巡查及交接",
+      "standard": "核对安保当班巡查、重点区域、异常处置和交接记录。疏散通道有异常时立即报处。",
+      "score": 3.0,
+      "original_review": "",
+      "sop_codes": [
+        "F11",
+        "F18"
+      ]
+    },
+    {
+      "source": "F",
+      "code": "E-01",
+      "title": "班前班后对账",
+      "standard": "查PMS/POS、支付流水及交班记录是否按班次核对；异常列入交接并送财务复核。",
+      "score": 4.0,
+      "original_review": "",
+      "sop_codes": [
+        "F09",
+        "F11",
+        "M03"
+      ]
+    },
+    {
+      "source": "F",
+      "code": "E-02",
+      "title": "收款、押金与退款",
+      "standard": "抽查是否使用公司指定收款渠道，押金、退款及冲销有凭证和审批，账单与资金流转可追溯。",
+      "score": 4.0,
+      "original_review": "",
+      "sop_codes": [
+        "F09",
+        "M03"
+      ]
+    },
+    {
+      "source": "F",
+      "code": "E-03",
+      "title": "发票与账单",
+      "standard": "抽查申请、开票、退款和更正记录与实际消费、订单及审批一致。疑似虚假发票列为专项复核。",
+      "score": 4.0,
+      "original_review": "",
+      "sop_codes": [
+        "F09",
+        "M03"
+      ]
+    },
+    {
+      "source": "F",
+      "code": "E-04",
+      "title": "团队账、S账和挂账",
+      "standard": "抽查挂账登记、交接、对账及催收留痕；S账超过原定48小时应核查原因和处理记录。团队及协议账按财务确认的适用账期核验。",
+      "score": 4.0,
+      "original_review": "",
+      "sop_codes": [
+        "F09",
+        "M03"
+      ]
+    },
+    {
+      "source": "F",
+      "code": "E-05",
+      "title": "销售及提成凭证",
+      "standard": "抽查小程序售房、会员充值、陶瓷、早餐、旅拍等适用项目的订单、归属及提成凭证。实际销售记录按各自岗位的现行方案复核。",
+      "score": 4.0,
+      "original_review": "",
+      "sop_codes": [
+        "F10"
+      ]
+    },
+    {
+      "source": "F",
+      "code": "R-01",
+      "title": "实名、入住与隐私",
+      "standard": "公安登记、未成年人或访客流程出现重大异常，或疑似开重房、违规制卡、泄露入住信息。",
+      "score": null,
+      "original_review": "前厅主管初核，前厅经理报店长并按事件性质复核。",
+      "sop_codes": [
+        "F08",
+        "F13"
+      ]
+    },
+    {
+      "source": "F",
+      "code": "R-02",
+      "title": "私收、造假与资金",
+      "standard": "疑似私人账户收款、隐瞒错账、私自平账、虚假协议或发票、虚构好评或篡改资料。保全原始记录。",
+      "score": null,
+      "original_review": "前厅经理与财务核对原始凭证，店长组织专项复核。",
+      "sop_codes": [
+        "F09",
+        "F13",
+        "F17",
+        "M03"
+      ]
+    },
+    {
+      "source": "F",
+      "code": "R-03",
+      "title": "重大客诉或监管事件",
+      "standard": "未闭环或处置失当，且出现平台升级、舆情、监管介入或重大赔付等情形，立即上报。",
+      "score": null,
+      "original_review": "前厅经理牵头归因，按实际适用的岗位条款复核。",
+      "sop_codes": [
+        "F13",
+        "F20"
+      ]
+    },
+    {
+      "source": "F",
+      "code": "R-04",
+      "title": "重复问题整改",
+      "standard": "逐月跟踪已书面整改的同类问题，登记重复发生日期、已有整改措施及复查结果。",
+      "score": null,
+      "original_review": "前厅经理复核并报店长。达到岗位红线条件时另行认定。",
+      "sop_codes": [
+        "F13",
+        "F17"
+      ]
+    },
+    {
+      "source": "F",
+      "code": "R-05",
+      "title": "证照与上岗要求",
+      "standard": "按本店确认的岗位适用证照和上岗条件检查，异常标记并交负责人处理。",
+      "score": null,
+      "original_review": "前厅经理核对并跟踪至具备上岗条件。",
+      "sop_codes": [
+        "F13"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "A-01",
+      "title": "布草一客一换",
+      "standard": "方巾、面巾、浴巾、地巾、床单、枕套、被套一客一换",
+      "score": 2.5,
+      "original_review": "",
+      "sop_codes": [
+        "H01"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "A-02",
+      "title": "布草洁净及完整",
+      "standard": "布草表面无污渍、毛边、染色、洗涤剂残留；无破损",
+      "score": 2.5,
+      "original_review": "",
+      "sop_codes": [
+        "H01"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "A-03",
+      "title": "铺床平整",
+      "standard": "床单、枕套、被套平整度符合要求（无大褶皱）",
+      "score": 2.5,
+      "original_review": "",
+      "sop_codes": [
+        "H01"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "A-04",
+      "title": "床上布草毛发",
+      "standard": "每间有效样本的床单、枕套、被套无肉眼可见毛发。至少抽查3间已清洁房，记房号和房态。",
+      "score": 2.5,
+      "original_review": "",
+      "sop_codes": [
+        "H01"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "A-05",
+      "title": "干净布草与回收隔离",
+      "standard": "干净布草离地存放，布草车洁污分区。回收布草与干净用品分开存放和运送。",
+      "score": 2.5,
+      "original_review": "",
+      "sop_codes": [
+        "H03"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "A-06",
+      "title": "客用品状态和补充",
+      "standard": "抽查客用易耗品外观完好、清洁，适用时封口完整。查缺时核对当班补充记录。",
+      "score": 2.5,
+      "original_review": "",
+      "sop_codes": [
+        "H01"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "A-07",
+      "title": "客用品配置",
+      "standard": "按房型配置单核对客用品品类和数量，缺项应补足或按已批准的替代配置记录。",
+      "score": 2.5,
+      "original_review": "",
+      "sop_codes": [
+        "H01"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "A-08",
+      "title": "衣架配置",
+      "standard": "南昌店衣架共8个（4个裤架、4个衣架），无影响使用的破损。采用已批准的房型配置时按配置单核验。",
+      "score": 2.5,
+      "original_review": "",
+      "sop_codes": [
+        "H01"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "B-01",
+      "title": "客房气味",
+      "standard": "客房无异味",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "H02"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "B-02",
+      "title": "大清房床箱下",
+      "standard": "抽查大清房床箱下，无垃圾、积灰、污渍。当月确认无大清计划或适用房时记“不适用”，有计划但未查记“待补查”。",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "H04"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "B-03",
+      "title": "软装洁净",
+      "standard": "窗帘、床尾巾、床裙、沙发/靠垫、玩偶无污渍",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "H02"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "B-04",
+      "title": "小冰箱及保险柜",
+      "standard": "小冰箱、保险柜内外无水渍、污渍、异味",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "H02"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "B-05",
+      "title": "天花板与绿植",
+      "standard": "天花板无蜘蛛网；花草无浮灰、枯枝败叶",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "H02"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "B-06",
+      "title": "镜面与玻璃",
+      "standard": "镜面、玻璃、不锈钢件无可见水渍、污渍或指纹。",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "H02"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "B-07",
+      "title": "灯具及装饰画",
+      "standard": "灯具（灯罩、灯架、灯泡、底座）、装饰画无浮灰、污渍",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "H02"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "B-08",
+      "title": "空调口与排风",
+      "standard": "空调出风口、回风口、换气扇无灰尘、毛絮、污垢",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "H02"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "B-09",
+      "title": "开关及资料架",
+      "standard": "台历底座、开关面板、插线板、电源线、资料架无灰尘",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "H02"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "B-10",
+      "title": "客房电器表面",
+      "standard": "电视、音响、投影仪/装饰边框、遥控器/遥控器盒、电脑表面无毛絮、水印、积灰",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "H02"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "B-11",
+      "title": "烧水壶",
+      "standard": "烧水壶表面无水渍，壶内无水垢、余水不成滩",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "H02"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "B-12",
+      "title": "窗帘状态",
+      "standard": "窗帘无脱钩或影响遮挡的破损。发现故障记录房号、报修及临时处置情况。",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "H02",
+        "H16"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "B-13",
+      "title": "托盘及易耗品筐",
+      "standard": "托盘、易耗品筐无污渍、水渍或积灰。杯具卫生在B-24核验。",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "H02"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "B-14",
+      "title": "墙面及天花板",
+      "standard": "墙面及天花板无污渍、涂鸦、油迹、胶渍",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "H02"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "B-15",
+      "title": "地板及地毯",
+      "standard": "地毯、地板无渣子、污垢、垃圾",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "H02"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "B-16",
+      "title": "家具及饰面",
+      "standard": "门边框/房号牌、衣柜、书桌/椅子、茶几、床头柜、床屏、木饰面、格栅、装饰边框无积灰、涂料、发霉、污渍",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "H02"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "B-17",
+      "title": "卫浴与排水",
+      "standard": "面盆、马桶无黄渍、污渍或毛发，地漏畅通，密封胶无明显发霉或翘起。",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "H02"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "B-18",
+      "title": "瓶装洗护用品",
+      "standard": "瓶装沐浴用品无溢出，表面无水渍、污渍",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "H02"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "B-19",
+      "title": "垃圾桶",
+      "standard": "垃圾桶表面无污渍、水渍；垃圾袋套放标准（不外露）",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "H02"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "B-20",
+      "title": "地脚线与窗轨",
+      "standard": "地脚线无毛絮/积灰；窗户轨道无杂物垃圾",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "H02"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "B-21",
+      "title": "清洁剂标识",
+      "standard": "瓶装清洁用品（员工用）粘贴实物名称",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "H03"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "B-22",
+      "title": "客用品摆放",
+      "standard": "客用品摆放标准统一（参照酒店标准）",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "H01"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "B-23",
+      "title": "五色抹布",
+      "standard": "抹布分类及使用正确（五色：绿杯具、蓝淋浴间、黄镜面、咖啡马桶、红抹尘），分开存放",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "H03",
+        "H17"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "B-24",
+      "title": "杯具卫生",
+      "standard": "房间杯具（水杯、漱口杯）清洁，无水渍、指纹、污渍，无缺口",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "H02"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "B-25",
+      "title": "设备功能与报修",
+      "standard": "验电视、空调、除湿机等本房配置设备的功能，并将异常与报修、房态记录相互核对。必要时停用并复查后释放。",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "H02",
+        "H08",
+        "H12",
+        "H16"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "C-01",
+      "title": "外围地面",
+      "standard": "外围地面无垃圾、杂物",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "H05"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "C-02",
+      "title": "外立面玻璃",
+      "standard": "抽查从安全位置可见的外立面玻璃，无明显污渍、残缺或遗留杂物。",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "H05"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "C-03",
+      "title": "电梯与楼梯",
+      "standard": "电梯门/边框无水渍、毛絮；轿厢内及楼梯墙面/地面无污渍、垃圾",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "H05"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "C-04",
+      "title": "公区灯具",
+      "standard": "公区灯具清洁，无蜘蛛网、残缺或影响使用的损坏。故障区分清洁责任和工程责任。",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "H05",
+        "H07",
+        "H16"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "C-05",
+      "title": "资料架及展示柜",
+      "standard": "宣传资料架、展示柜无毛絮、积灰",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "H05"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "C-06",
+      "title": "疏散及消防设备",
+      "standard": "疏散通道无占堵。灭火器、应急照明、出口指示及报警设施无可见异常，核对巡检或报修记录。",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "F18",
+        "H07",
+        "H16"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "C-07",
+      "title": "公区天花板",
+      "standard": "天花板无脱皮、网状物",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "H05"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "C-08",
+      "title": "绿植",
+      "standard": "绿植无枯枝败叶，表面无积灰，盆内无杂物、垃圾",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "H05"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "C-09",
+      "title": "公区电器",
+      "standard": "空调、换气扇、灯具、公用电话、开关面板无积灰、毛絮",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "H05"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "C-10",
+      "title": "公厕地面与气味",
+      "standard": "公共卫生间无异味；地面无毛发、污渍、垃圾",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "H06"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "C-11",
+      "title": "公厕用品",
+      "standard": "公共卫生间客用品无缺失，备量充足",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "H06"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "C-12",
+      "title": "洁具及烘手设备",
+      "standard": "公共卫生间马桶、便池无黄渍，及时冲洗；烘手机正常工作",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "H06"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "C-13",
+      "title": "给排水",
+      "standard": "洗手池、马桶及便池无堵塞、溢水或漏水，故障有报修和必要的临时隔离。",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "H06",
+        "H07",
+        "H16"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "C-14",
+      "title": "走廊地面",
+      "standard": "走廊地板、地毯无污渍、垃圾",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "H05"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "C-15",
+      "title": "公区装饰",
+      "standard": "公区装饰物（装饰画、装饰品）无破损、积灰",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "H05"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "R-01",
+      "title": "消毒与交叉污染",
+      "standard": "查消毒间分区、五色抹布、消毒柜使用和记录。发现疑似交叉污染、未消毒用品用于对客服务时，立即停用相关用品并记录。",
+      "score": null,
+      "original_review": "客房主管现场处置，客房经理组织核实。",
+      "sop_codes": [
+        "H03",
+        "H15",
+        "H17"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "R-02",
+      "title": "卫生监管与上岗",
+      "standard": "查岗位适用证照及状态。卫生监督部门处罚、书面通报或责令整改的，附原始凭据走专项复核。",
+      "score": null,
+      "original_review": "客房经理报店长，按岗位条款核定。",
+      "sop_codes": [
+        "H15",
+        "H17"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "R-03",
+      "title": "安全、设施与房态",
+      "standard": "查消防、用电、漏水或故障房是否及时报修、隔离及调整房态。重大安全风险或异常须立即上报。",
+      "score": null,
+      "original_review": "工程主管处置设备，客房经理核对房态及复查。",
+      "sop_codes": [
+        "H07",
+        "H08",
+        "H12",
+        "H15",
+        "H16"
+      ]
+    },
+    {
+      "source": "H",
+      "code": "R-04",
+      "title": "重大客诉、资料与重犯",
+      "standard": "重大客诉、疑似伪造质检或追损资料、整改后反复发生的问题，逐件记录事实、责任和整改史。",
+      "score": null,
+      "original_review": "客房经理牵头，店长按适用条款复核。",
+      "sop_codes": [
+        "H15"
+      ]
+    },
+    {
+      "source": "D",
+      "code": "A-01",
+      "title": "餐厅环境",
+      "standard": "门、窗、墙面、地面、天花板、空调出风口无积灰、油渍、网状物",
+      "score": 2.5,
+      "original_review": "",
+      "sop_codes": [
+        "D01"
+      ]
+    },
+    {
+      "source": "D",
+      "code": "A-02",
+      "title": "桌椅及备餐台",
+      "standard": "客用桌椅、备餐台、装饰柜、绿植无积灰、油垢、杂物",
+      "score": 2.5,
+      "original_review": "",
+      "sop_codes": [
+        "D01"
+      ]
+    },
+    {
+      "source": "D",
+      "code": "A-03",
+      "title": "餐具与玻璃器皿",
+      "standard": "餐具、玻璃器皿无缺口、无污渍、水渍、指纹",
+      "score": 2.5,
+      "original_review": "",
+      "sop_codes": [
+        "D01",
+        "D07"
+      ]
+    },
+    {
+      "source": "D",
+      "code": "A-04",
+      "title": "台布与桌下",
+      "standard": "台布、椅套、桌布无污渍、破损；餐桌下无杂物垃圾",
+      "score": 2.5,
+      "original_review": "",
+      "sop_codes": [
+        "D01",
+        "D07"
+      ]
+    },
+    {
+      "source": "D",
+      "code": "A-05",
+      "title": "灯具与冷藏设备",
+      "standard": "灯具、冰柜等设备清洁并能正常使用。故障有报修、停用或替换记录，涉及食品安全时立即隔离。",
+      "score": 2.5,
+      "original_review": "",
+      "sop_codes": [
+        "D01"
+      ]
+    },
+    {
+      "source": "D",
+      "code": "A-06",
+      "title": "自助餐设备",
+      "standard": "果汁鼎、布菲锅、热水器、保温壶表面无水垢、水渍",
+      "score": 2.5,
+      "original_review": "",
+      "sop_codes": [
+        "D01"
+      ]
+    },
+    {
+      "source": "D",
+      "code": "A-07",
+      "title": "气味与垃圾管理",
+      "standard": "餐厅无异味；地面无垃圾；垃圾桶清洁",
+      "score": 2.5,
+      "original_review": "",
+      "sop_codes": [
+        "D01"
+      ]
+    },
+    {
+      "source": "D",
+      "code": "A-08",
+      "title": "食品摆台与温度",
+      "standard": "核对摆台、食品温度及取餐工具。9:30前在供食品备量不少于1/4盆，问题记档口和时间。空盘事件归C-10。",
+      "score": 2.5,
+      "original_review": "",
+      "sop_codes": [
+        "D04",
+        "D05",
+        "D13"
+      ]
+    },
+    {
+      "source": "D",
+      "code": "B-01",
+      "title": "厨房清洁",
+      "standard": "天花板、墙面、灶台、抽油烟机无油垢、网状物；地面无积水油渍",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "D02"
+      ]
+    },
+    {
+      "source": "D",
+      "code": "B-02",
+      "title": "冷藏分区与卫生",
+      "standard": "冰箱及冰柜清洁，无明显积霜或积水。生熟、成品半成品及易交叉污染的原料分区，并按储存要求存放。",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "D08"
+      ]
+    },
+    {
+      "source": "D",
+      "code": "B-03",
+      "title": "原料覆盖及标识",
+      "standard": "开封或分装原料妥善覆盖，标签与实物、开封日期和应使用期限一致。",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "D08"
+      ]
+    },
+    {
+      "source": "D",
+      "code": "B-04",
+      "title": "加工工具卫生",
+      "standard": "案板、菜墩、刀架、炉具、厨具无残留物、污垢",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "D02"
+      ]
+    },
+    {
+      "source": "D",
+      "code": "B-05",
+      "title": "排水与调味台",
+      "standard": "排水沟无垃圾异味；调味台覆盖纱布或盖子",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "D02"
+      ]
+    },
+    {
+      "source": "D",
+      "code": "B-06",
+      "title": "灭蚊灯与杂物",
+      "standard": "操作区灭蚊灯可用，厨房无私人物品随意放置。",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "D02",
+        "D09"
+      ]
+    },
+    {
+      "source": "D",
+      "code": "B-07",
+      "title": "留样区域管理",
+      "standard": "留样容器、存放区域及展示设施干净，与食品加工和非留样用品合理分开。",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "D09"
+      ]
+    },
+    {
+      "source": "D",
+      "code": "B-08",
+      "title": "包装与餐具存放",
+      "standard": "食品接触用包装、容器按本店核定标准使用，已消毒餐具妥善存放，防止再次污染。",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "D02",
+        "D03"
+      ]
+    },
+    {
+      "source": "D",
+      "code": "B-09",
+      "title": "原料批次及有效期",
+      "standard": "核对原料、成品或自制品的日期、批次、保存条件和有效期，按标签或本店已确认的储存要求核验。",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "D08"
+      ]
+    },
+    {
+      "source": "D",
+      "code": "B-10",
+      "title": "虫害迹象巡查",
+      "standard": "查操作区、储存区和地沟是否有虫害或污染迹象。发现异常记录点位、即时措施及复查，涉及食品风险登记专项复核。",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "D09",
+        "D11"
+      ]
+    },
+    {
+      "source": "D",
+      "code": "C-01",
+      "title": "热菜与主食",
+      "standard": "按现行早餐配置检查热煲6个（5个热菜、1个主食），每缺1个扣1分。",
+      "score": 3.0,
+      "original_review": "",
+      "sop_codes": [
+        "D04",
+        "D13"
+      ]
+    },
+    {
+      "source": "D",
+      "code": "C-02",
+      "title": "粥与小菜",
+      "standard": "粥2款、小菜3个，每缺1款或1个扣0.5分。",
+      "score": 3.0,
+      "original_review": "",
+      "sop_codes": [
+        "D04"
+      ]
+    },
+    {
+      "source": "D",
+      "code": "C-03",
+      "title": "蒸点与炸品",
+      "standard": "蒸点8款、炸品6个，每缺1款或1个扣0.3分。",
+      "score": 3.0,
+      "original_review": "",
+      "sop_codes": [
+        "D04"
+      ]
+    },
+    {
+      "source": "D",
+      "code": "C-04",
+      "title": "浇头与调料",
+      "standard": "浇头3种、调料9种，每缺1种扣0.2分。",
+      "score": 3.0,
+      "original_review": "",
+      "sop_codes": [
+        "D04"
+      ]
+    },
+    {
+      "source": "D",
+      "code": "C-05",
+      "title": "面包糕点",
+      "standard": "面包糕点9款，每缺1款扣0.3分。",
+      "score": 3.0,
+      "original_review": "",
+      "sop_codes": [
+        "D04"
+      ]
+    },
+    {
+      "source": "D",
+      "code": "C-06",
+      "title": "饮品与茶饮",
+      "standard": "饮品4款（含牛奶）、茶饮6种，每缺1款或1种扣0.3分。",
+      "score": 3.0,
+      "original_review": "",
+      "sop_codes": [
+        "D04"
+      ]
+    },
+    {
+      "source": "D",
+      "code": "C-07",
+      "title": "燕麦与沙拉",
+      "standard": "燕麦2种、沙拉4种，每缺1种扣0.5分。",
+      "score": 3.0,
+      "original_review": "",
+      "sop_codes": [
+        "D04"
+      ]
+    },
+    {
+      "source": "D",
+      "code": "C-08",
+      "title": "水果与酸奶",
+      "standard": "酸奶1种、切水果3种、整水果3种，每缺1种扣0.5分。",
+      "score": 3.0,
+      "original_review": "",
+      "sop_codes": [
+        "D04"
+      ]
+    },
+    {
+      "source": "D",
+      "code": "C-09",
+      "title": "现煮主食",
+      "standard": "现煮主食3款（面条、粉、馄饨），每缺1款扣1分。",
+      "score": 3.0,
+      "original_review": "",
+      "sop_codes": [
+        "D04"
+      ]
+    },
+    {
+      "source": "D",
+      "code": "C-10",
+      "title": "出品补充",
+      "standard": "9:30前核查出品补充，每处空盘超过5分钟扣1分，记录开始和补齐时间。同一缺品已在C-01至C-09计扣的，本项不重复扣。",
+      "score": 3.0,
+      "original_review": "",
+      "sop_codes": [
+        "D05",
+        "D13"
+      ]
+    },
+    {
+      "source": "D",
+      "code": "D-01",
+      "title": "餐具消毒记录",
+      "standard": "餐具清洗消毒执行本店要求，消毒柜运行正常，记录可追溯到班次和责任人。",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "D03"
+      ]
+    },
+    {
+      "source": "D",
+      "code": "D-02",
+      "title": "冷藏冷冻温度记录",
+      "standard": "各冷藏、冷冻设备温度可读，按本店要求记录，异常有处置和复查记录。",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "D08"
+      ]
+    },
+    {
+      "source": "D",
+      "code": "D-03",
+      "title": "食品留样记录",
+      "standard": "适用时按本店现行留样要求核对品种、标注、保存条件、时长和处置记录。",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "D09"
+      ]
+    },
+    {
+      "source": "D",
+      "code": "D-04",
+      "title": "防虫设施维护",
+      "standard": "灭蝇灯、风幕机等设施正常，有清洁或保养记录，故障及时报修。",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "D02",
+        "D09"
+      ]
+    },
+    {
+      "source": "D",
+      "code": "D-05",
+      "title": "适用证照与晨检",
+      "standard": "岗位适用证照有效，核对晨检记录和异常上岗处置记录。",
+      "score": 2.0,
+      "original_review": "",
+      "sop_codes": [
+        "D10"
+      ]
+    },
+    {
+      "source": "D",
+      "code": "E-01",
+      "title": "响应需求",
+      "standard": "听到客人呼唤或需求，5秒内口头回应并示意（如“好的，马上”）",
+      "score": 4.0,
+      "original_review": "",
+      "sop_codes": [
+        "D06"
+      ]
+    },
+    {
+      "source": "D",
+      "code": "E-02",
+      "title": "座位及档口指引",
+      "standard": "主动为客人指引座位、倒水、介绍早餐档口",
+      "score": 4.0,
+      "original_review": "",
+      "sop_codes": [
+        "D06"
+      ]
+    },
+    {
+      "source": "D",
+      "code": "E-03",
+      "title": "离席撤盘",
+      "standard": "撤盘及时（客人离座后3分钟内撤走空盘）",
+      "score": 4.0,
+      "original_review": "",
+      "sop_codes": [
+        "D06",
+        "D07"
+      ]
+    },
+    {
+      "source": "D",
+      "code": "E-04",
+      "title": "礼貌沟通",
+      "standard": "对客服务中使用敬语（请、您好、谢谢、对不起、再见）",
+      "score": 4.0,
+      "original_review": "",
+      "sop_codes": [
+        "D06"
+      ]
+    },
+    {
+      "source": "D",
+      "code": "E-05",
+      "title": "投诉响应和交接",
+      "standard": "抽查投诉受理、跟进、反馈及关闭记录。食品疑虑、异物或疑似食源性事件立即上报并登记专项复核。",
+      "score": 4.0,
+      "original_review": "",
+      "sop_codes": [
+        "D06",
+        "D07",
+        "D11",
+        "D13"
+      ]
+    },
+    {
+      "source": "D",
+      "code": "R-01",
+      "title": "过期、变质或来源异常",
+      "standard": "发现过期、腐败变质、来源或日期无法核实的原料或成品时，先停用并隔离，登记批次、数量、位置和后续处理。",
+      "score": null,
+      "original_review": "发现人通知副厨和厨师长，厨师长报店长。",
+      "sop_codes": [
+        "D08",
+        "D11",
+        "D16"
+      ]
+    },
+    {
+      "source": "D",
+      "code": "R-02",
+      "title": "疑似食源性事故或监管处置",
+      "standard": "接获异常反馈或监管通知时，及时上报，核对订单、出品批次、过程记录及留样等资料，保留原始凭据。",
+      "score": null,
+      "original_review": "厨师长报店长，按本店应急流程办理。",
+      "sop_codes": [
+        "D11",
+        "D16"
+      ]
+    },
+    {
+      "source": "D",
+      "code": "R-03",
+      "title": "交叉污染、虫害或冷链异常",
+      "standard": "发现可能污染出品的异常时，及时停用受影响食品或设备，记录影响范围并复查。",
+      "score": null,
+      "original_review": "副厨组织处置，厨师长核验恢复条件。",
+      "sop_codes": [
+        "D08",
+        "D11",
+        "D16"
+      ]
+    },
+    {
+      "source": "D",
+      "code": "R-04",
+      "title": "在岗证照与整改复发",
+      "standard": "记录岗位适用证照异常、同类问题复发及资料缺失或疑似造假，追踪整改和复查。",
+      "score": null,
+      "original_review": "厨师长复核并报店长确认。",
+      "sop_codes": [
+        "D10",
+        "D11"
+      ]
+    }
+  ]
+}

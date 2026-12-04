@@ -1,0 +1,13 @@
+{
+  "pages": ["pages/work/index"],
+  "window": {
+    "navigationBarTitleText": "陶舍店务",
+    "navigationBarBackgroundColor": "#fffaf3",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#f4eee5"
+  },
+  "requiredPrivateInfos": ["getLocation"],
+  "permission": {
+    "scope.userLocation": {"desc": "上传任务照片时核验是否位于陶舍酒店西站店的上传范围内"}
+  }
+}

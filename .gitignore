@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+node_modules/
+artifacts/
+.env
+.env.*
+miniprogram/project.private.config.json
+site_config.json
+common_site_config.json

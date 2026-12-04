@@ -1,0 +1,462 @@
+<view class="page {{profile && !task && !tool ? 'with-navigation' : ''}} {{profile && (toolForm || tool === 'staff' || tool === 'schedule' || (toolDetail && canReviseSop) || (task && (task.working || task.canExplain || (task.can_review && task.status === 'pending') || (task.can_review_late && task.late_state === 'pending')))) ? 'with-action' : ''}}">
+  <view wx:if="{{!profile}}" class="login">
+    <template is="screen-bar" data="{{screenTitle:'员工登录'}}"/>
+    <view class="panel">
+      <form class="work-form" bindsubmit="authenticate">
+        <view class="login-field">
+          <view class="field-label">姓名拼音首字母</view>
+          <input class="form-input" name="account" aria-label="姓名拼音首字母" maxlength="80" placeholder="例如 ZS" bindinput="formatAccount" confirm-type="next" />
+        </view>
+        <view class="login-field">
+          <view class="field-label">密码</view>
+          <input class="form-input" name="password" aria-label="密码" password maxlength="128" placeholder="输入员工密码" confirm-type="done" />
+        </view>
+        <view wx:if="{{error}}" class="login-error error" aria-role="alert">{{error}}</view>
+        <button class="login-submit primary action-button" form-type="submit" disabled="{{busy}}" loading="{{busy}}">{{busy ? '正在登录…' : '登录'}}</button>
+      </form>
+    </view>
+  </view>
+
+  <block wx:else>
+    <template wx:if="{{task || tool || tab !== 'home'}}" is="screen-bar" data="{{screenTitle:task ? '任务详情' : tool ? (toolForm ? toolForm.title : toolDetail ? toolDetail.title : toolTitle) : tab === 'daily' ? '每日巡查' : tab === 'review' ? '待审批' : tab === 'messages' ? '消息' : '岗位任务', taskBack:!!task, toolBack:!!tool && !task, identity:!task && !tool ? profile.department + '·' + profile.position + '·' + profile.name : '', busy}}"/>
+    <view wx:if="{{error && !tool && (!task || formEditing || !(task.working || task.canExplain || (task.can_review && task.status === 'pending') || (task.can_review_late && task.late_state === 'pending')))}}" class="error screen-error" aria-role="alert">
+      <text>{{error}}</text>
+      <button wx:if="{{!task && !busy}}" class="retry-button" size="mini" bindtap="retryView">重试</button>
+    </view>
+    <view wx:if="{{syncWarning && !error && !tool && !task}}" class="sync-notice" aria-role="status">
+      <text>更新暂时失败，正在显示最近的数据</text><button class="retry-button" size="mini" bindtap="retryView">重试</button>
+    </view>
+    <block wx:if="{{task}}">
+      <view class="panel task-detail">
+        <view class="task-header"><text class="detail-title">{{task.title}}</text><text class="status {{task.tone}}">{{task.statusLabel}}</text></view>
+        <view class="task-meta">{{task.person}}</view>
+        <view class="detail-period">{{task.period}}</view>
+        <view wx:if="{{task.instructions}}" class="detail-standard">
+          <view class="field-label">执行要求</view>
+          <view class="description">{{task.instructions}}</view>
+        </view>
+        <view wx:if="{{task.inspection_note}}" class="description">{{task.inspection_note}}</view>
+        <view wx:if="{{task.sop_version}}" class="muted">SOP V{{task.sop_version}}</view>
+      </view>
+
+      <view wx:if="{{task.lateExplanation}}" class="panel">
+        <view class="task-header"><text class="heading">已提交的逾期原因</text><text class="status {{task.late_state === 'rejected' ? 'urgent' : task.late_state === 'approved' ? 'ready' : 'waiting'}}">{{task.lateExplanation.statusLabel}}</text></view>
+        <view wx:if="{{task.lateExplanation.time}}" class="task-meta">{{task.lateExplanation.time}}</view>
+        <view class="description">{{task.lateExplanation.reason}}</view>
+        <block wx:if="{{task.lateExplanation.decision_note}}">
+          <view class="field-label">上级审批意见</view>
+          <view class="description">{{task.lateExplanation.decision_note}}</view>
+        </block>
+      </view>
+
+      <view wx:if="{{task.has_inspection_photos || task.inspection_photos_expired}}" class="panel">
+        <view class="heading">现场问题照片</view>
+        <view wx:if="{{task.inspection_photos_expired}}" class="muted">照片保留期已满。</view>
+        <button wx:elif="{{!issueEvidence.length}}" size="mini" disabled="{{busy}}" bindtap="readIssueEvidence">查看问题照片</button>
+        <view wx:else class="gallery">
+          <image wx:for="{{issueEvidence}}" wx:key="*this" src="{{item}}" mode="aspectFill" lazy-load data-path="{{item}}" data-issue="{{true}}" bindtap="previewEvidence"/>
+        </view>
+      </view>
+
+      <view wx:if="{{task.has_submission}}" class="panel">
+        <view class="heading">提交记录</view>
+        <view class="description">{{task.submission_note}}</view>
+        <view wx:for="{{task.inspection_results}}" wx:key="point" class="check">
+          {{item.point}} · {{item.outcome === 'pass' ? '合格' : item.outcome === 'issue' ? '异常' : '不适用'}}
+          <view wx:if="{{item.note}}" class="muted">{{item.note}}</view>
+        </view>
+        <view class="gallery" wx:if="{{evidence.length}}">
+          <image wx:for="{{evidence}}" wx:key="*this" src="{{item}}" mode="aspectFill" lazy-load data-path="{{item}}" bindtap="previewEvidence" />
+        </view>
+        <button wx:if="{{task.photo_count && evidenceOffset !== null}}" size="mini" disabled="{{busy}}" bindtap="readEvidence">{{evidence.length ? '加载更多照片' : '查看提交照片'}}</button>
+        <view wx:if="{{evidenceExpired}}" class="muted">照片保留期已满。</view>
+        <view wx:if="{{task.review_note}}" class="description">{{task.reviewer_name}} · {{task.review_note}}</view>
+      </view>
+
+      <block wx:if="{{task.working}}">
+        <view wx:if="{{checks.length}}" class="panel">
+          <view class="section-title section-in-panel">逐项检查</view>
+          <view class="check" wx:for="{{checks}}" wx:key="label">
+            <view class="heading">{{item.label}}</view>
+            <view class="muted">{{item.instruction}}</view>
+            <picker range="{{outcomeLabels}}" value="{{item.outcomeIndex + 1}}" data-index="{{index}}" data-field="outcomeIndex" bindchange="updateCheck">
+              <view class="form-input picker-value">{{outcomeLabels[item.outcomeIndex + 1]}}<text class="picker-chevron">⌄</text></view>
+            </picker>
+            <input wx:if="{{item.outcomeIndex >= 0}}" placeholder="记录或不适用原因" value="{{item.note}}" data-index="{{index}}" data-field="note" bindinput="updateCheck" bindfocus="focusForm" bindblur="blurForm" maxlength="500" />
+            <block wx:if="{{item.outcomeIndex === 1}}">
+              <input placeholder="异常负责人" value="{{item.responsible}}" data-index="{{index}}" data-field="responsible" bindinput="updateCheck" bindfocus="focusForm" bindblur="blurForm" maxlength="100" />
+              <input placeholder="整改截止，YYYY-MM-DD HH:mm" value="{{item.due}}" data-index="{{index}}" data-field="due" bindinput="updateCheck" bindfocus="focusForm" bindblur="blurForm" maxlength="16" />
+            </block>
+          </view>
+        </view>
+        <view class="panel">
+          <view class="section-title section-in-panel">完成说明<text class="section-note">{{task.noteRequired ? '（必填）' : '（选填）'}}</text></view>
+          <textarea class="form-input detail-note" value="{{note}}" bindinput="updateNote" bindfocus="focusForm" bindblur="blurForm" cursor-spacing="78" placeholder="填写处理情况和现场记录" maxlength="500" />
+        </view>
+        <view wx:if="{{task.photo_count}}" class="panel">
+          <view class="section-title photo-section-title"><text>现场照片</text><text class="status quiet">已拍 {{photos.length}} 张</text></view>
+          <view class="gallery">
+            <view wx:for="{{photos}}" wx:key="path">
+              <image src="{{item.path}}" mode="aspectFill" />
+              <button size="mini" data-index="{{index}}" disabled="{{busy}}" bindtap="removePhoto">移除</button>
+            </view>
+          </view>
+          <button class="soft" disabled="{{busy}}" bindtap="takePhoto">拍摄现场照片</button>
+          <view class="muted evidence-hint">至少 {{task.photo_count}} 张 · 照片保留 30 天</view>
+          <view class="evidence-address">{{profile.photo_site.name}}</view>
+          <button wx:if="{{photos.length}}" disabled="{{busy}}" bindtap="verifyLocation">{{verified ? '门店定位已核验' : '核验手机定位'}}</button>
+        </view>
+      </block>
+
+      <view wx:if="{{task.canExplain || (task.can_review && task.status === 'pending') || (task.can_review_late && task.late_state === 'pending')}}" class="panel">
+        <view class="section-title section-in-panel">{{task.canExplain ? '逾期说明' : task.can_review_late && task.late_state === 'pending' ? '审批逾期说明' : '审核任务'}}</view>
+        <textarea class="form-input detail-note" value="{{note}}" bindinput="updateNote" bindfocus="focusForm" bindblur="blurForm" cursor-spacing="78" placeholder="{{task.canExplain ? '填写逾期原因' : '填写审批意见'}}" maxlength="500" />
+      </view>
+
+      <view wx:if="{{!formEditing && (task.working || task.canExplain || (task.can_review && task.status === 'pending') || (task.can_review_late && task.late_state === 'pending'))}}" class="action-footer">
+        <view wx:if="{{error}}" class="error action-error" aria-role="alert">{{error}}</view>
+        <block wx:if="{{task.working}}">
+          <view wx:if="{{photoProgress !== null}}" class="action-summary" aria-role="status">照片已上传 {{photoProgress}} / {{photos.length}}</view>
+          <view wx:elif="{{task.photo_count && (photos.length < task.photo_count || !verified)}}" class="action-summary">{{photos.length < task.photo_count ? '提交前至少拍摄 ' + task.photo_count + ' 张照片' : '请先核验门店定位'}}</view>
+          <button class="primary action-button" loading="{{busy && photoProgress !== null}}" disabled="{{busy || photos.length < task.photo_count || (photos.length && !verified)}}" bindtap="submit">提交审核</button>
+        </block>
+        <button wx:if="{{task.canExplain}}" class="primary action-button" disabled="{{busy}}" data-method="explain_late" bindtap="decide">提交逾期原因</button>
+        <view wx:if="{{task.can_review && task.status === 'pending'}}" class="action-pair">
+          <button class="soft action-button" disabled="{{busy}}" data-method="review" data-decision="returned" bindtap="decide">退回补做</button>
+          <button class="primary action-button" disabled="{{busy}}" data-method="review" data-decision="approved" bindtap="decide">通过</button>
+        </view>
+        <view wx:if="{{task.can_review_late && task.late_state === 'pending'}}" class="action-pair">
+          <button class="soft action-button" disabled="{{busy}}" data-method="decide_late" data-decision="rejected" bindtap="decide">驳回原因</button>
+          <button class="primary action-button" disabled="{{busy}}" data-method="decide_late" data-decision="approved" bindtap="decide">批准原因</button>
+        </view>
+      </view>
+    </block>
+
+    <block wx:elif="{{tool}}">
+      <view wx:if="{{error && !toolForm}}" class="error screen-error" aria-role="alert">
+        <text>{{error}}</text><button wx:if="{{!toolDetail && !busy}}" class="retry-button" size="mini" bindtap="retryTool">重试</button>
+      </view>
+      <block wx:if="{{tool === 'publish' && toolForm}}">
+        <form class="publish-form" bindsubmit="saveToolForm">
+          <view class="publish-card">
+            <view class="publish-section-title">任务内容</view>
+            <view class="publish-field">
+              <label class="field-label">任务名称</label>
+              <input class="form-input publish-input" maxlength="100" value="{{toolForm.values.title}}" placeholder="例如：检查前厅交班记录" data-key="title" bindinput="setToolInput" bindfocus="focusForm" bindblur="blurForm" cursor-spacing="85"/>
+            </view>
+            <view class="publish-field">
+              <label class="field-label">任务要求</label>
+              <textarea class="form-input publish-description" maxlength="2000" value="{{toolForm.values.instructions}}" placeholder="填写需要完成的事项和验收标准" data-key="instructions" bindinput="setToolInput" bindfocus="focusForm" bindblur="blurForm" cursor-spacing="85" show-confirm-bar="{{false}}"/>
+            </view>
+          </view>
+
+          <view class="publish-card">
+            <view class="publish-section-title">派发对象</view>
+            <view class="publish-choice-row" aria-role="group" aria-label="派发范围">
+              <button wx:for="{{toolForm.fields[toolForm.fieldIndex.scope].options}}" wx:key="value" class="publish-choice {{toolForm.values.scope === item.value ? 'selected' : ''}}" data-key="scope" data-value="{{item.value}}" bindtap="choosePublishOption" disabled="{{busy}}">{{item.label}}</button>
+            </view>
+            <block wx:if="{{toolForm.values.scope !== 'all'}}">
+              <picker wx:if="{{toolForm.values.scope === 'person'}}" mode="selector" range="{{toolForm.fields[toolForm.fieldIndex.staff].options}}" range-key="label" value="{{toolForm.fields[toolForm.fieldIndex.staff].selectedIndex}}" data-key="staff" bindchange="setToolInput" disabled="{{busy}}">
+                <view class="form-input picker-value publish-picker">
+                  <text class="{{toolForm.values.staff ? '' : 'publish-placeholder'}}">{{toolForm.fields[toolForm.fieldIndex.staff].options[toolForm.fields[toolForm.fieldIndex.staff].selectedIndex].label}}</text>
+                  <text class="publish-chevron">⌄</text>
+                </view>
+              </picker>
+              <picker wx:else mode="selector" range="{{toolForm.fields[toolForm.fieldIndex.department].options}}" range-key="label" value="{{toolForm.fields[toolForm.fieldIndex.department].selectedIndex}}" data-key="department" bindchange="setToolInput" disabled="{{busy}}">
+                <view class="form-input picker-value publish-picker">
+                  <text class="{{toolForm.values.department ? '' : 'publish-placeholder'}}">{{toolForm.fields[toolForm.fieldIndex.department].options[toolForm.fields[toolForm.fieldIndex.department].selectedIndex].label}}</text>
+                  <text class="publish-chevron">⌄</text>
+                </view>
+              </picker>
+            </block>
+            <view wx:else class="publish-recipient-note">此任务将派发给权限范围内的 {{publishStatus.recipients}} 位员工。</view>
+          </view>
+
+          <view class="publish-card">
+            <view class="publish-section-title">执行与验收 <text class="publish-section-note">北京时间</text></view>
+            <view class="publish-time-grid">
+              <view class="publish-field">
+                <label class="field-label">执行日期</label>
+                <picker mode="date" value="{{toolForm.values.date}}" start="{{publishToday}}" data-key="date" bindchange="setToolInput" disabled="{{busy}}">
+                  <view class="form-input picker-value publish-picker"><text>{{toolForm.values.date}}</text><text class="publish-chevron">⌄</text></view>
+                </picker>
+              </view>
+              <view class="publish-field">
+                <label class="field-label">截止时间</label>
+                <picker mode="time" value="{{toolForm.values.ends_at}}" data-key="ends_at" bindchange="setToolInput" disabled="{{busy}}">
+                  <view class="form-input picker-value publish-picker"><text>{{toolForm.values.ends_at}}</text><text class="publish-chevron">⌄</text></view>
+                </picker>
+              </view>
+            </view>
+            <view wx:if="{{publishStatus.invalidTime}}" class="publish-time-error" aria-role="alert">截止时间须晚于当前时间，且不能选 00:00。</view>
+            <view class="publish-field">
+              <label class="field-label">验收凭据</label>
+              <view class="publish-choice-row evidence-choices" aria-role="group" aria-label="验收凭据">
+                <button wx:for="{{toolForm.fields[toolForm.fieldIndex.photo_count].options}}" wx:key="value" class="publish-choice {{toolForm.values.photo_count === item.value ? 'selected' : ''}}" data-key="photo_count" data-value="{{item.value}}" bindtap="choosePublishOption" disabled="{{busy}}">{{item.label}}</button>
+              </view>
+              <view wx:if="{{toolForm.values.photo_count}}" class="publish-recipient-note">接收人须拍摄至少 1 张现场照片。</view>
+            </view>
+          </view>
+
+          <view wx:if="{{!formEditing}}" class="action-footer">
+            <view wx:if="{{error}}" class="error action-error" aria-role="alert">{{error}}</view>
+            <view wx:if="{{!error}}" class="action-summary">
+              <text>{{publishStatus.recipients ? '已选 ' + publishStatus.recipients + ' 人' : '请选择派发对象'}}</text>
+              <text>{{toolForm.values.date}} {{toolForm.values.ends_at}} 截止</text>
+            </view>
+            <button class="primary action-button" form-type="submit" loading="{{busy}}" disabled="{{busy || !publishStatus.ready}}">{{publishStatus.recipients ? '派发给 ' + publishStatus.recipients + ' 人' : '确认派发'}}</button>
+          </view>
+        </form>
+      </block>
+      <block wx:elif="{{toolForm}}">
+        <form class="work-form" bindsubmit="saveToolForm">
+          <view wx:for="{{toolForm.sections}}" wx:for-item="section" wx:key="name" class="panel">
+            <view class="section-title section-in-panel photo-section-title">
+              <text>{{section.name}}</text>
+              <text wx:if="{{section.paired}}" class="section-note">北京时间</text>
+            </view>
+            <view class="{{section.paired ? 'form-pair' : ''}}">
+              <block wx:for="{{section.indexes}}" wx:for-item="fieldIndex" wx:key="*this">
+                <template is="tool-field" data="{{item:toolForm.fields[fieldIndex], index:fieldIndex, values:toolForm.values, busy}}"/>
+              </block>
+            </view>
+          </view>
+          <view wx:if="{{tool === 'correction'}}" class="panel">
+            <view class="section-title photo-section-title"><text>现场问题照片</text><text class="status quiet">{{issuePhotos.length}} / 5</text></view>
+            <view class="gallery">
+              <view wx:for="{{issuePhotos}}" wx:key="path">
+                <image src="{{item.path}}" mode="aspectFill"/>
+                <button size="mini" disabled="{{busy}}" data-index="{{index}}" bindtap="removeIssue">移除</button>
+              </view>
+            </view>
+            <button class="soft" disabled="{{busy || issuePhotos.length >= 5}}" bindtap="photographIssue">拍摄现场照片</button>
+            <view class="muted evidence-hint">至少拍 1 张，照片保留 30 天</view>
+          </view>
+          <view wx:if="{{!formEditing}}" class="action-footer">
+            <view wx:if="{{error}}" class="error action-error" aria-role="alert">{{error}}</view>
+            <view wx:elif="{{tool === 'correction' && !issuePhotos.length}}" class="action-summary">派发前请拍摄问题照片</view>
+            <button class="primary action-button" form-type="submit" loading="{{busy}}" disabled="{{busy || (tool === 'correction' && !issuePhotos.length)}}">{{tool === 'correction' ? '派发整改工单' : '保存'}}</button>
+          </view>
+        </form>
+      </block>
+      <block wx:elif="{{toolDetail}}">
+        <view class="panel" wx:for="{{toolDetail.rows}}" wx:key="version">
+          <view class="task-header"><text class="heading">SOP V{{item.version}}</text><text class="status {{item.version === toolDetail.version ? 'ready' : 'quiet'}}">{{item.version === toolDetail.version ? '当前版本' : '历史版本'}}</text></view>
+          <view class="muted">{{item.change_note}}</view>
+          <view class="description">{{item.steps}}</view>
+          <view wx:if="{{item.shots}}" class="description">拍照要求　{{item.shots}}</view>
+          <view wx:if="{{item.other_evidence}}" class="description">验收标准　{{item.other_evidence}}</view>
+        </view>
+        <button wx:if="{{toolDetail.rows.length < sopVersionCount}}" class="soft more-button" bindtap="showMoreSop">显示更多历史版本</button>
+        <view wx:if="{{canReviseSop}}" class="action-footer">
+          <button class="primary action-button" disabled="{{busy}}" bindtap="reviseSop">修订 SOP</button>
+        </view>
+      </block>
+      <block wx:else>
+        <view wx:if="{{tool === 'team'}}" class="panel list-controls">
+          <view class="field-label">工作类型</view>
+          <picker range="{{toolKinds}}" value="{{toolKindIndex}}" bindchange="changeTeamKind" disabled="{{busy}}">
+            <view class="form-input picker-value">{{toolKinds[toolKindIndex]}}<text class="picker-chevron">⌄</text></view>
+          </picker>
+        </view>
+        <view wx:if="{{tool === 'sop' || tool === 'staff'}}" class="panel list-controls">
+          <input class="form-input" value="{{toolSearch}}" placeholder="{{tool === 'sop' ? '搜索岗位或 SOP' : '搜索员工、岗位或账号'}}" confirm-type="search" bindinput="searchTool" bindfocus="focusForm" bindblur="blurForm" disabled="{{busy}}"/>
+        </view>
+        <view wx:if="{{tool === 'performance'}}" class="panel list-controls">
+          <view class="segmented">
+            <button class="{{toolMonth === 0 ? 'selected' : ''}}" data-month="0" bindtap="changePerformance">本月</button>
+            <button class="{{toolMonth === 1 ? 'selected' : ''}}" data-month="1" bindtap="changePerformance">上月</button>
+          </view>
+        </view>
+        <block wx:if="{{tool === 'team'}}">
+          <template is="task-cards" data="{{rows:toolRows, showKind:true}}"/>
+          <button wx:if="{{toolOffset !== null && toolRowCount <= toolLimit}}" class="soft more-button" disabled="{{busy}}" bindtap="moreTeam">加载更多</button>
+        </block>
+        <block wx:elif="{{tool === 'sop'}}">
+          <block wx:for="{{toolRows}}" wx:key="code">
+            <view class="panel tappable" data-code="{{item.code}}" bindtap="openSop" hover-class="pressed">
+              <view class="task-header"><text class="heading">{{item.title}}</text><text class="status ready">V{{item.version}}</text></view>
+              <view class="task-meta">{{item.department}}·{{item.position}}</view>
+            </view>
+          </block>
+        </block>
+        <block wx:elif="{{tool === 'staff'}}">
+          <block wx:for="{{toolRows}}" wx:key="id">
+            <view class="panel">
+              <view class="task-header"><text class="heading">{{item.display_name}}</text><text class="status {{item.enabled ? 'ready' : 'quiet'}}">{{item.enabled ? '启用' : '停用'}}</text></view>
+              <view class="task-meta">{{item.department}}·{{item.position}}{{item.management_level ? ' · ' + item.management_level + '级管理员' : ''}}</view>
+              <view class="account-row"><text>登录账号</text><text>{{item.login_account || '未生成'}}</text></view>
+              <view wx:if="{{item.can_edit && item.enabled}}" class="inline-actions">
+                <button size="mini" class="soft" disabled="{{busy}}" data-id="{{item.id}}" bindtap="editStaff">编辑资料</button>
+                <button size="mini" class="warn" disabled="{{busy}}" data-id="{{item.id}}" bindtap="disableStaff">停用</button>
+              </view>
+            </view>
+          </block>
+        </block>
+        <block wx:elif="{{tool === 'schedule' || tool === 'performance'}}">
+          <block wx:for="{{toolRows}}" wx:key="id">
+            <view class="panel">
+              <view class="task-header">
+                <text class="heading">{{item.person}}</text>
+                <text wx:if="{{tool === 'schedule'}}" class="status ready">{{item.shift}}</text>
+              </view>
+              <block wx:if="{{tool === 'schedule'}}">
+                <view class="task-meta">{{item.date}}{{item.is_lead ? ' · 当班负责人' : ''}}</view>
+                <view wx:if="{{item.locations.length}}" class="schedule-locations">
+                  <text wx:for="{{item.locations}}" wx:for-item="location" wx:key="*this" class="status quiet">{{location}}</text>
+                </view>
+              </block>
+              <view wx:else class="performance-values">
+                <view><text>{{item.due}}</text><text>应做</text></view>
+                <view><text>{{item.on_time}}</text><text>按时</text></view>
+                <view><text>{{item.pending}}</text><text>待审</text></view>
+                <view><text>{{item.late}}</text><text>逾期通过</text></view>
+                <view><text>{{item.missing}}</text><text>未完成</text></view>
+              </view>
+            </view>
+          </block>
+        </block>
+        <button wx:if="{{toolRowCount > toolLimit}}" class="soft more-button" bindtap="showMoreToolRows">显示更多</button>
+        <view wx:if="{{busy && !toolRows.length}}" class="panel empty loading">正在加载…</view>
+        <view wx:elif="{{!toolRows.length && !error && tool !== 'publish' && tool !== 'correction'}}" class="panel empty">暂无记录</view>
+        <view wx:if="{{!formEditing && (tool === 'staff' || tool === 'schedule')}}" class="action-footer">
+          <button wx:if="{{tool === 'staff'}}" class="primary action-button" disabled="{{busy}}" bindtap="editStaff">添加员工</button>
+          <button wx:else class="primary action-button" disabled="{{busy}}" bindtap="addShift">添加排班</button>
+        </view>
+      </block>
+    </block>
+
+    <block wx:elif="{{tab === 'home'}}">
+      <view class="hero">
+        <image class="hero-photo" src="/assets/taoshe-lobby.jpg" mode="aspectFill" aria-hidden="true"/>
+        <view class="hero-shade"/>
+        <view class="hero-summary">
+          <view class="hero-site">{{profile.site ? '陶舍酒店 · ' + profile.site : '陶舍酒店'}}{{summary.date ? ' · ' + summary.date : ''}}</view>
+          <view class="hero-title" aria-role="heading">工作台</view>
+          <view class="hero-identity">{{profile.department}}·{{profile.position}}·{{profile.name}}</view>
+        </view>
+        <button class="hero-exit" size="mini" disabled="{{busy}}" bindtap="logout">退出</button>
+      </view>
+      <view class="overview" aria-label="今日概览">
+        <button class="metric" data-tab="daily" bindtap="switchTab"><text class="metric-value">{{summary ? summary.patrol : '—'}}</text><text class="metric-name">今日巡查</text></button>
+        <button wx:if="{{profile.can_publish || profile.access !== 'employee'}}" class="metric" data-tab="review" bindtap="switchTab"><text class="metric-value">{{summary ? summary.pending : '—'}}</text><text class="metric-name">待审批</text></button>
+        <button class="metric" data-tab="messages" bindtap="switchTab"><text class="metric-value">{{summary ? unread : '—'}}</text><text class="metric-name">未读消息</text></button>
+      </view>
+      <view class="section-title tool-heading">常用功能</view>
+      <view class="tools">
+        <button wx:for="{{tools}}" wx:key="id" class="tool-card" data-tool="{{item.id}}" aria-label="{{item.name + '，' + item.caption}}" bindtap="openTool" disabled="{{busy}}" hover-class="pressed">
+          <view class="tool-symbol"><view class="symbol symbol-{{item.icon}}"></view></view>
+          <text class="tool-name">{{item.name}}</text><text class="tool-arrow" aria-hidden="true">›</text>
+        </button>
+      </view>
+      <view wx:if="{{summary.ending.length}}" class="ending">
+        <view class="section-title tool-heading">即将截止</view>
+        <button wx:for="{{summary.ending}}" wx:key="id" class="panel ending-row" data-id="{{item.id}}" bindtap="open" hover-class="pressed">
+          <text class="ending-title">{{item.title}}</text><text class="status waiting">{{item.due}} 截止</text>
+        </button>
+      </view>
+    </block>
+
+    <block wx:else>
+      <view wx:if="{{tab === 'daily' || (tab === 'tasks' && (profile.can_view_team_tasks || (!team && taskCount)))}}" class="panel list-controls">
+        <view wx:if="{{profile.can_view_team_tasks}}" class="segmented">
+          <button class="{{!team ? 'selected' : ''}}" disabled="{{!team}}" bindtap="toggleTeam">我的任务</button>
+          <button class="{{team ? 'selected' : ''}}" disabled="{{team}}" bindtap="toggleTeam">团队任务</button>
+        </view>
+        <view wx:if="{{tab === 'daily'}}" class="daily-filters">
+          <view class="daily-filter-grid">
+            <picker mode="date" value="{{dailyDate || dailyToday}}" end="{{dailyToday}}" bindchange="changeDailyDate">
+              <view class="form-input picker-value daily-filter {{dailyDate ? 'filter-selected' : ''}}">
+                <view class="daily-filter-copy"><text class="daily-filter-label">巡查日期</text><text>{{dailyDate || '今天'}}</text></view><text class="picker-chevron">⌄</text>
+              </view>
+            </picker>
+            <template is="daily-filter-picker" data="{{key:'status', label:'任务状态', picker:dailyPickers.status}}"/>
+            <block wx:if="{{team && profile.can_view_team_tasks}}">
+              <template is="daily-filter-picker" data="{{key:'department', label:'部门', picker:dailyPickers.department}}"/>
+              <template is="daily-filter-picker" data="{{key:'position', label:'岗位', picker:dailyPickers.position}}"/>
+            </block>
+          </view>
+          <view class="daily-filter-summary">
+            <text aria-role="status">{{loading ? '正在加载巡查任务…' : '共 ' + filteredTaskCount + ' 项巡查任务'}}</text>
+            <button wx:if="{{dailyDate || dailyFiltered}}" class="daily-reset" size="mini" bindtap="resetDailyFilters">重置筛选</button>
+          </view>
+        </view>
+        <view wx:elif="{{!team && taskCount}}" class="list-filters">
+          <button class="{{filter === 'all' ? 'picked' : ''}}" data-filter="all" bindtap="changeFilter">全部</button>
+          <button class="{{filter === 'action' ? 'picked' : ''}}" data-filter="action" bindtap="changeFilter">待处理</button>
+          <button class="{{filter === 'submitted' ? 'picked' : ''}}" data-filter="submitted" bindtap="changeFilter">已提交</button>
+        </view>
+      </view>
+      <block wx:if="{{tab === 'messages'}}">
+        <view class="panel tappable {{item.is_read ? '' : 'unread-card'}}" wx:for="{{notices}}" wx:key="id" data-id="{{item.task_id}}" data-notice="{{item.id}}" bindtap="open" hover-class="pressed">
+          <view class="task-header"><text class="heading">{{item.task_title}}</text><text class="status {{item.is_read ? 'quiet' : 'ready'}}">{{item.is_read ? '已读' : '未读'}}</text></view>
+          <view class="muted">{{item.label}}{{item.time ? ' · ' + item.time : ''}}</view>
+          <view wx:if="{{item.reason}}" class="muted">{{item.reason}}</view>
+        </view>
+        <view wx:if="{{!notices.length && !error}}" class="panel empty {{loading ? 'loading' : ''}}">{{loading ? '正在加载…' : '暂无消息'}}</view>
+        <button wx:if="{{noticeMore && noticeLimit < 100}}" class="soft more-button" loading="{{loading}}" disabled="{{loading}}" bindtap="moreNotices">查看更多消息</button>
+      </block>
+      <block wx:else>
+        <template is="task-cards" data="{{rows:visibleTasks, showKind:tab === 'review'}}"/>
+        <button wx:if="{{filteredTaskCount > listLimit}}" class="soft more-button" bindtap="showMoreRows">显示更多任务</button>
+        <view wx:if="{{!filteredTaskCount && !error}}" class="panel empty {{loading ? 'loading' : ''}}">{{loading ? '正在加载…' : tab === 'daily' ? (dailyFiltered ? '没有符合筛选条件的巡查任务' : dailyDate ? '所选日期暂无巡查任务' : '今天暂无巡查任务') : filter !== 'all' ? '此状态暂无任务' : tab === 'review' ? '暂无待审批任务' : '暂无岗位任务'}}</view>
+      </block>
+    </block>
+
+    <view wx:if="{{!task && !tool}}" class="navigation">
+      <button class="nav-item {{tab === 'home' ? 'current' : ''}}" data-tab="home" bindtap="switchTab"><view class="nav-symbol symbol symbol-home"></view><text>工作台</text></button>
+      <button class="nav-item {{tab === 'tasks' ? 'current' : ''}}" data-tab="tasks" bindtap="switchTab"><view class="nav-symbol symbol symbol-book"></view><text>岗位任务</text></button>
+      <button class="nav-item {{tab === 'daily' ? 'current' : ''}}" data-tab="daily" bindtap="switchTab"><view class="nav-symbol symbol symbol-calendar"></view><text>每日巡查</text></button>
+      <button wx:if="{{profile.can_publish || profile.access !== 'employee'}}" class="nav-item {{tab === 'review' ? 'current' : ''}}" data-tab="review" bindtap="switchTab"><view class="nav-symbol symbol symbol-review"></view><text>审批</text></button>
+      <button class="nav-item {{tab === 'messages' ? 'current' : ''}}" data-tab="messages" bindtap="switchTab">
+        <view class="nav-symbol symbol symbol-message"></view><text wx:if="{{unread}}" class="nav-badge">{{unread > 99 ? '99+' : unread}}</text><text>消息</text>
+      </button>
+    </view>
+  </block>
+</view>
+
+<template name="screen-bar">
+  <view class="screen-bar">
+    <button wx:if="{{taskBack}}" class="screen-back" disabled="{{busy}}" bindtap="back" aria-label="返回上一页"><view class="screen-back-icon"/></button>
+    <button wx:elif="{{toolBack}}" class="screen-back" disabled="{{busy}}" bindtap="closeTool" aria-label="返回上一页"><view class="screen-back-icon"/></button>
+    <view class="screen-copy">
+      <view class="screen-title">{{screenTitle}}</view>
+      <view wx:if="{{identity}}" class="screen-identity">{{identity}}</view>
+    </view>
+  </view>
+</template>
+
+<template name="daily-filter-picker">
+  <picker mode="selector" range="{{picker.options}}" value="{{picker.index}}" data-key="{{key}}" bindchange="changeDailyFilter">
+    <view class="form-input picker-value daily-filter {{picker.index ? 'filter-selected' : ''}}">
+      <view class="daily-filter-copy"><text class="daily-filter-label">{{label}}</text><text>{{picker.options[picker.index]}}</text></view><text class="picker-chevron">⌄</text>
+    </view>
+  </picker>
+</template>
+
+<template name="tool-field">
+  <view class="form-field">
+    <label wx:if="{{item.type !== 'switch'}}" class="field-label">{{item.label}}</label>
+    <textarea wx:if="{{item.type === 'textarea'}}" class="form-input form-area" maxlength="{{item.max}}" value="{{values[item.key]}}" data-index="{{index}}" bindinput="setToolInput" bindfocus="focusForm" bindblur="blurForm" cursor-spacing="78" disabled="{{busy}}"/>
+    <picker wx:elif="{{item.type === 'select'}}" mode="selector" range="{{item.options}}" range-key="label" value="{{item.selectedIndex}}" data-index="{{index}}" bindchange="setToolInput" disabled="{{busy}}">
+      <view class="form-input picker-value"><text>{{item.options[item.selectedIndex].label || '请选择'}}</text><text class="picker-chevron">⌄</text></view>
+    </picker>
+    <picker wx:elif="{{item.type === 'date' || item.type === 'time'}}" mode="{{item.type}}" value="{{values[item.key]}}" data-index="{{index}}" bindchange="setToolInput" disabled="{{busy}}">
+      <view class="form-input picker-value"><text>{{values[item.key] || '请选择'}}</text><text class="picker-chevron">⌄</text></view>
+    </picker>
+    <view wx:elif="{{item.type === 'switch'}}" class="switch-row">
+      <text>{{item.label}}</text><switch color="#8e4f38" checked="{{values[item.key] === true}}" data-index="{{index}}" bindchange="setToolInput" disabled="{{busy}}"/>
+    </view>
+    <input wx:else class="form-input" type="{{item.type === 'password' ? 'number' : 'text'}}" password="{{item.type === 'password'}}" maxlength="{{item.max}}" value="{{values[item.key]}}" data-index="{{index}}" bindinput="setToolInput" bindfocus="focusForm" bindblur="blurForm" cursor-spacing="78" disabled="{{busy}}"/>
+  </view>
+</template>
+
+<template name="task-cards">
+  <block wx:for="{{rows}}" wx:key="id">
+    <view class="panel task-card tappable" data-id="{{item.id}}" bindtap="open" hover-class="pressed">
+      <view class="task-header"><text class="heading">{{item.title}}</text><text class="status {{item.tone}}">{{item.statusLabel}}</text></view>
+      <view class="task-meta">{{item.person}}{{showKind && item.kindLabel ? '　/　' + item.kindLabel : ''}}</view>
+      <view wx:if="{{item.listPeriod}}" class="task-meta">{{item.listPeriod}}</view>
+    </view>
+  </block>
+</template>
